@@ -14,44 +14,44 @@ a{text-decoration:none}
 nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px solid var(--border);height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;box-shadow:0 2px 12px rgba(26,39,68,.06)}
 .logo img{height:46px;width:auto}
 .nav-links{display:flex;gap:22px;list-style:none;align-items:center}
-.nav-links a{font-size:12.5px;font-weight:500;color:var(--mid);white-space:nowrap}
+.nav-links a{font-size:14.5px;font-weight:500;color:var(--mid);white-space:nowrap}
 .nav-links a:hover,.nav-links a.cur{color:var(--navy)}
 .nav-links a.cur{border-bottom:2px solid var(--gold);padding-bottom:2px}
 .nav-dropdown{position:relative}
 .nav-dd-menu{display:none;position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);background:#fff;border:1px solid var(--border);border-radius:8px;box-shadow:0 8px 28px rgba(26,39,68,.12);min-width:160px;z-index:9999;overflow:hidden}
 .nav-dd-menu.open{display:block}
-.nav-dd-menu a{display:block;padding:12px 20px;font-size:13px;color:var(--navy)}
+.nav-dd-menu a{display:block;padding:12px 20px;font-size:15px;color:var(--navy)}
 .nav-dd-menu a:hover{background:var(--off)}
 .nav-r{display:flex;align-items:center;gap:12px}
 .lang-sw{display:flex;gap:2px;background:var(--off);border-radius:20px;padding:3px;border:1px solid var(--border)}
-.lb{padding:4px 10px;border:none;background:transparent;font-size:11px;font-weight:600;color:var(--mid);cursor:pointer;border-radius:16px;font-family:inherit}
+.lb{padding:4px 10px;border:none;background:transparent;font-size:13px;font-weight:600;color:var(--mid);cursor:pointer;border-radius:16px;font-family:inherit}
 .lb.on{background:var(--navy);color:#fff}
-.btn-nav{background:var(--navy);color:#fff;padding:9px 18px;border:none;border-radius:4px;font-size:13px;font-family:inherit;font-weight:500;cursor:pointer;text-decoration:none}
+.btn-nav{background:var(--navy);color:#fff;padding:9px 18px;border:none;border-radius:4px;font-size:15px;font-family:inherit;font-weight:500;cursor:pointer;text-decoration:none}
 
 .page-hero{position:relative;min-height:280px;display:flex;align-items:center;overflow:hidden;background:var(--navy2)}
 .page-hero-bg{position:absolute;inset:0;background:url('hero-bg.png') center/cover;opacity:.4;pointer-events:none}
 .page-hero-overlay{position:absolute;inset:0;background:linear-gradient(to right,rgba(10,20,45,.88) 40%,rgba(10,20,45,.4) 100%);pointer-events:none}
 .page-hero-txt{position:relative;z-index:2;padding:48px 80px;max-width:600px}
-.page-hero-label{font-size:11px;letter-spacing:2.5px;color:var(--gold);font-weight:600;margin-bottom:12px;text-transform:uppercase}
+.page-hero-label{font-size:13px;letter-spacing:2.5px;color:var(--gold);font-weight:600;margin-bottom:12px;text-transform:uppercase}
 .page-hero-txt h1{font-family:'Noto Serif TC',serif;font-size:34px;font-weight:700;color:#fff;line-height:1.3;margin-bottom:12px}
-.page-hero-txt p{font-size:13.5px;color:rgba(255,255,255,.82);line-height:1.85}
+.page-hero-txt p{font-size:15.5px;color:rgba(255,255,255,.82);line-height:1.85}
 
 #selector-wrap{display:flex;justify-content:center;padding:44px 0 8px;position:relative;height:76px}
 #sel-canvas{position:absolute;top:18px;left:50%;transform:translateX(-50%);pointer-events:none;cursor:pointer}
-.sel-hint{text-align:center;font-size:12px;color:var(--light);margin-bottom:36px}
+.sel-hint{text-align:center;font-size:14px;color:var(--light);margin-bottom:36px}
 
 /* FEATURED article */
 .featured{padding:0 80px 40px;max-width:1200px;margin:0 auto}
 .featured-card{display:grid;grid-template-columns:1fr 1fr;border-radius:12px;overflow:hidden;border:1px solid var(--border);transition:box-shadow .25s}
 .featured-card:hover{box-shadow:0 8px 32px rgba(26,39,68,.1)}
 .featured-img{min-height:280px;background-size:cover;background-position:center;position:relative}
-.featured-badge{position:absolute;top:16px;left:16px;background:var(--gold);color:#fff;font-size:10px;font-weight:700;padding:4px 12px;border-radius:20px;letter-spacing:.8px}
+.featured-badge{position:absolute;top:16px;left:16px;background:var(--gold);color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:20px;letter-spacing:.8px}
 .featured-body{padding:32px 36px;display:flex;flex-direction:column;justify-content:center;background:#fff}
-.featured-cat{font-size:11px;letter-spacing:2px;color:var(--gold);font-weight:600;margin-bottom:10px;text-transform:uppercase}
+.featured-cat{font-size:13px;letter-spacing:2px;color:var(--gold);font-weight:600;margin-bottom:10px;text-transform:uppercase}
 .featured-title{font-family:'Noto Serif TC',serif;font-size:20px;font-weight:700;color:var(--navy);line-height:1.5;margin-bottom:12px}
-.featured-desc{font-size:13px;color:var(--mid);line-height:1.8;margin-bottom:20px}
-.featured-meta{font-size:11.5px;color:var(--light);display:flex;gap:16px;align-items:center}
-.read-btn{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--navy);border:1.5px solid var(--navy);padding:8px 18px;border-radius:4px;transition:all .2s;margin-top:18px;width:fit-content}
+.featured-desc{font-size:15px;color:var(--mid);line-height:1.8;margin-bottom:20px}
+.featured-meta{font-size:13.5px;color:var(--light);display:flex;gap:16px;align-items:center}
+.read-btn{display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:600;color:var(--navy);border:1.5px solid var(--navy);padding:8px 18px;border-radius:4px;transition:all .2s;margin-top:18px;width:fit-content}
 .read-btn:hover{background:var(--navy);color:#fff}
 
 /* ARTICLES GRID */
@@ -60,33 +60,33 @@ nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px
 .article-card{border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:box-shadow .25s,transform .2s;background:#fff}
 .article-card:hover{box-shadow:0 6px 24px rgba(26,39,68,.1);transform:translateY(-3px)}
 .article-img{height:140px;background-size:cover;background-position:center;position:relative}
-.article-cat-badge{position:absolute;bottom:10px;left:12px;font-size:10px;font-weight:700;padding:3px 10px;border-radius:20px;letter-spacing:.5px}
+.article-cat-badge{position:absolute;bottom:10px;left:12px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px;letter-spacing:.5px}
 .article-body{padding:18px}
-.article-title{font-family:'Noto Serif TC',serif;font-size:14.5px;font-weight:700;color:var(--navy);line-height:1.5;margin-bottom:8px}
-.article-desc{font-size:12.5px;color:var(--mid);line-height:1.7;margin-bottom:12px}
-.article-meta{font-size:11px;color:var(--light);display:flex;justify-content:space-between;align-items:center}
-.article-read{font-size:11.5px;font-weight:600;color:var(--gold)}
+.article-title{font-family:'Noto Serif TC',serif;font-size:16px;font-weight:700;color:var(--navy);line-height:1.5;margin-bottom:8px}
+.article-desc{font-size:14.5px;color:var(--mid);line-height:1.7;margin-bottom:12px}
+.article-meta{font-size:13px;color:var(--light);display:flex;justify-content:space-between;align-items:center}
+.article-read{font-size:13.5px;font-weight:600;color:var(--gold)}
 
 .art-hidden{display:none!important}
 
 .cta-bar{background:var(--navy2);padding:40px 80px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .cta-bar h2{font-family:'Noto Serif TC',serif;font-size:20px;font-weight:700;color:#fff;margin-bottom:6px}
-.cta-bar p{font-size:13px;color:rgba(255,255,255,.7)}
-.btn-gold{background:var(--gold);color:#fff;padding:11px 22px;border-radius:4px;font-size:13px;font-weight:600;text-decoration:none;display:inline-block}
-.btn-wa{background:#25D366;color:#fff;padding:11px 20px;border-radius:4px;font-size:13px;font-weight:600;text-decoration:none;display:inline-block}
+.cta-bar p{font-size:15px;color:rgba(255,255,255,.7)}
+.btn-gold{background:var(--gold);color:#fff;padding:11px 22px;border-radius:4px;font-size:15px;font-weight:600;text-decoration:none;display:inline-block}
+.btn-wa{background:#25D366;color:#fff;padding:11px 20px;border-radius:4px;font-size:15px;font-weight:600;text-decoration:none;display:inline-block}
 
 footer{background:var(--navy);padding:50px 80px 28px}
 .footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:36px}
-.ft{font-size:12px;color:rgba(255,255,255,.5);line-height:1.8;margin-top:10px}
-.footer-col h4{font-size:10.5px;font-weight:700;color:var(--gold);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:12px}
+.ft{font-size:14px;color:rgba(255,255,255,.5);line-height:1.8;margin-top:10px}
+.footer-col h4{font-size:12.5px;font-weight:700;color:var(--gold);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:12px}
 .footer-col ul{list-style:none}
 .footer-col li{margin-bottom:9px}
-.footer-col a{font-size:12px;color:rgba(255,255,255,.6);text-decoration:none}
+.footer-col a{font-size:14px;color:rgba(255,255,255,.6);text-decoration:none}
 .footer-col a:hover{color:var(--gold)}
 .social-row{display:flex;gap:8px;margin-top:14px}
-.sb{width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);font-size:13px;cursor:pointer;text-decoration:none}
+.sb{width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);font-size:15px;cursor:pointer;text-decoration:none}
 .sb:hover{border-color:var(--gold);color:var(--gold)}
-.footer-bot{border-top:1px solid rgba(255,255,255,.1);padding-top:18px;display:flex;justify-content:space-between;font-size:11.5px;color:rgba(255,255,255,.4)}
+.footer-bot{border-top:1px solid rgba(255,255,255,.1);padding-top:18px;display:flex;justify-content:space-between;font-size:13.5px;color:rgba(255,255,255,.4)}
 .footer-bot a{color:rgba(255,255,255,.4);text-decoration:none}
 .wa-float{position:fixed;bottom:28px;right:28px;width:52px;height:52px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);cursor:pointer;z-index:9998;font-size:24px;text-decoration:none}
 
@@ -94,6 +94,8 @@ footer{background:var(--navy);padding:50px 80px 28px}
 
 @media(max-width:960px){nav{padding:0 20px}.nav-links{display:none}.featured,.articles-sec,.cta-bar{padding-left:24px;padding-right:24px}.featured-card{grid-template-columns:1fr}.articles-grid{grid-template-columns:1fr 1fr}.page-hero-txt{padding:40px 24px}footer{padding:40px 24px 24px}.footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.articles-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}}
+a.article-card{display:block;color:inherit}
+a.featured-card{color:inherit}
 </style>
 </head>
 <body>
@@ -111,7 +113,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
     <li><a href="contact.html">聯絡我們</a></li>
   </ul>
   <div class="nav-r">
-    <span style="font-size:12px;color:var(--mid)">📞 +852 5338 4136</span>
+    <span style="font-size:14px;color:var(--mid)">📞 +852 5338 4136</span>
     <div class="lang-sw"><button class="lb on">繁</button><button class="lb">简</button><button class="lb">EN</button></div>
     <a href="contact.html" class="btn-nav">免費諮詢</a>
   </div>
@@ -133,128 +135,87 @@ footer{background:var(--navy);padding:50px 80px 28px}
 
 <!-- FEATURED -->
 <div class="featured">
-  <div class="featured-card" data-cat="身份規劃">
+  <a href="article-policy-address-2026-talent.html" class="featured-card" data-cat="身份規劃">
     <div class="featured-img" style="background:url('https://images.unsplash.com/photo-1486325212027-8081e485255e?w=700&q=70') center/cover">
-      <div class="featured-badge">置頂推薦</div>
+      <div class="featured-badge">最新</div>
     </div>
     <div class="featured-body">
       <div class="featured-cat">身份規劃</div>
-      <h2 class="featured-title">高才通計劃 2025 年最新更新：配額調整及申請攻略全面解析</h2>
-      <p class="featured-desc">香港入境事務處最新公布高才通計劃 2025 年度配額安排，B 類申請競爭進一步加劇。本文深入分析三個申請類別的最新要求、常見拒簽原因，以及如何提高申請成功率的實用建議。</p>
-      <div class="featured-meta">
-        <span>📅 2024年10月</span>
-        <span>⏱ 閱讀約8分鐘</span>
-      </div>
-      <a href="#" class="read-btn">閱讀全文 →</a>
+      <h2 class="featured-title">2026 年施政報告：人才及升學新措施重點</h2>
+      <p class="featured-desc">整理 2026 年施政報告與人才入境及升學相關的措施，包括高才通續期放寬、IANG 大灣區試點延長及新的短期培訓簽證。</p>
+      <div class="featured-meta"><span>2026年12月</span><span class="read-btn">閱讀全文 →</span></div>
     </div>
-  </div>
+  </a>
 </div>
 
 <!-- ARTICLES GRID -->
 <div class="articles-sec">
   <div class="articles-grid" id="articles-grid">
-
-    <!-- 身份規劃 -->
-    <div class="article-card" data-cat="身份規劃">
+    <a href="article-ttps-2026.html" class="article-card" data-cat="身份規劃">
       <div class="article-img" style="background:url('https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?w=500&q=70') center/cover">
         <span class="article-cat-badge" style="background:rgba(26,39,68,.85);color:#c9a84c">身份規劃</span>
       </div>
       <div class="article-body">
-        <h3 class="article-title">優才計劃 vs 高才通：兩大計劃深度比較，哪個更適合你？</h3>
-        <p class="article-desc">從申請資格、所需時間、成功率及配套安排全面比較，助你選擇最適合的香港身份申請途徑。</p>
-        <div class="article-meta"><span>2024年8月</span><span class="article-read">閱讀全文 →</span></div>
+        <h3 class="article-title">高才通計劃 A、B、C 類申請資格（2026 年版）</h3>
+        <p class="article-desc">三個類別的收入、學歷及工作經驗要求，以及首次逗留期限的分別。</p>
+        <div class="article-meta"><span>2026年12月</span><span class="article-read">閱讀全文 →</span></div>
       </div>
-    </div>
+    </a>
 
-    <div class="article-card" data-cat="身份規劃">
+    <a href="article-qmas-2026.html" class="article-card" data-cat="身份規劃">
       <div class="article-img" style="background:url('https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=500&q=70') center/cover">
         <span class="article-cat-badge" style="background:rgba(26,39,68,.85);color:#c9a84c">身份規劃</span>
       </div>
       <div class="article-body">
-        <h3 class="article-title">新資本投資者入境計劃（CIES）詳解：3000萬港元如何配置最划算？</h3>
-        <p class="article-desc">深入解析 CIES 指定資產類別、投資組合策略，以及申請過程中常見的文件問題與解決方法。</p>
-        <div class="article-meta"><span>2024年9月</span><span class="article-read">閱讀全文 →</span></div>
+        <h3 class="article-title">優才計劃：綜合計分制與成就計分制有何分別？</h3>
+        <p class="article-desc">優才計劃現行兩種評核方式的準則、首次逗留期限及續期安排。</p>
+        <div class="article-meta"><span>2026年12月</span><span class="article-read">閱讀全文 →</span></div>
       </div>
-    </div>
+    </a>
 
-    <div class="article-card" data-cat="身份規劃">
+    <a href="article-cies-2026.html" class="article-card" data-cat="身份規劃">
+      <div class="article-img" style="background:url('https://images.unsplash.com/photo-1526129318478-62ed807ebdf9?w=500&q=70') center/cover">
+        <span class="article-cat-badge" style="background:rgba(26,39,68,.85);color:#c9a84c">身份規劃</span>
+      </div>
+      <div class="article-body">
+        <h3 class="article-title">新資本投資者入境計劃（CIES）：3,000 萬投資如何分配？</h3>
+        <p class="article-desc">淨資產要求、2,700 萬獲許投資資產與 300 萬投資組合的分配，以及物業投資上限。</p>
+        <div class="article-meta"><span>2026年12月</span><span class="article-read">閱讀全文 →</span></div>
+      </div>
+    </a>
+
+    <a href="article-iang-vs-asmtp.html" class="article-card" data-cat="身份規劃">
       <div class="article-img" style="background:url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=500&q=70') center/cover">
         <span class="article-cat-badge" style="background:rgba(26,39,68,.85);color:#c9a84c">身份規劃</span>
       </div>
       <div class="article-body">
-        <h3 class="article-title">輸入內地人才計劃（IANG）申請指南：僱主與僱員須知</h3>
-        <p class="article-desc">詳細說明 IANG 計劃的申請條件、所需文件清單，以及僱主如何證明職位屬於本地人才短缺範疇。</p>
-        <div class="article-meta"><span>2024年7月</span><span class="article-read">閱讀全文 →</span></div>
+        <h3 class="article-title">IANG 與輸入內地人才計劃（ASMTP）：兩者有何分別？</h3>
+        <p class="article-desc">兩個常被混淆的計劃：一個為在港畢業生而設，一個需要先有香港僱主聘用。</p>
+        <div class="article-meta"><span>2026年12月</span><span class="article-read">閱讀全文 →</span></div>
       </div>
-    </div>
+    </a>
 
-    <!-- 升學資訊 -->
-    <div class="article-card" data-cat="升學資訊">
-      <div class="article-img" style="background:url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=500&q=70') center/cover">
-        <span class="article-cat-badge" style="background:rgba(201,168,76,.9);color:#fff">升學資訊</span>
-      </div>
-      <div class="article-body">
-        <h3 class="article-title">香港八大 2025 年入學要求全面更新：內地生申請攻略</h3>
-        <p class="article-desc">整理香港八所大學最新的內地生收生要求、截止日期及申請程序，附各院校熱門課程競爭程度分析。</p>
-        <div class="article-meta"><span>2024年9月</span><span class="article-read">閱讀全文 →</span></div>
-      </div>
-    </div>
-
-    <div class="article-card" data-cat="升學資訊">
-      <div class="article-img" style="background:url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=500&q=70') center/cover">
-        <span class="article-cat-badge" style="background:rgba(201,168,76,.9);color:#fff">升學資訊</span>
-      </div>
-      <div class="article-body">
-        <h3 class="article-title">香港大學 HKU 碩士課程申請全指南：個人陳述如何突圍而出？</h3>
-        <p class="article-desc">拆解 HKU 各院校收生委員會最重視的申請材料，分享成功個人陳述的結構與寫作技巧。</p>
-        <div class="article-meta"><span>2024年8月</span><span class="article-read">閱讀全文 →</span></div>
-      </div>
-    </div>
-
-    <div class="article-card" data-cat="升學資訊">
+    <a href="article-hk-masters-timeline.html" class="article-card" data-cat="升學資訊">
       <div class="article-img" style="background:url('https://images.unsplash.com/photo-1562774053-701939374585?w=500&q=70') center/cover">
-        <span class="article-cat-badge" style="background:rgba(201,168,76,.9);color:#fff">升學資訊</span>
+        <span class="article-cat-badge" style="background:rgba(26,39,68,.85);color:#c9a84c">升學資訊</span>
       </div>
       <div class="article-body">
-        <h3 class="article-title">內地學生赴港升學：生活費、住宿與適應期完整攻略</h3>
-        <p class="article-desc">從宿舍申請、租房選擇、每月生活開支，到校園生活適應，為準備赴港升學的你提供全面實用建議。</p>
-        <div class="article-meta"><span>2024年7月</span><span class="article-read">閱讀全文 →</span></div>
+        <h3 class="article-title">申請香港碩士課程：時間表與文件準備清單</h3>
+        <p class="article-desc">由選校、語言成績到遞交申請，入學前約一年開始的準備步驟及常見文件。</p>
+        <div class="article-meta"><span>2026年12月</span><span class="article-read">閱讀全文 →</span></div>
       </div>
-    </div>
+    </a>
 
-    <!-- MBA/DBA -->
-    <div class="article-card" data-cat="MBA / DBA">
-      <div class="article-img" style="background:url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=500&q=70') center/cover">
-        <span class="article-cat-badge" style="background:rgba(15,26,48,.85);color:#c9a84c">MBA / DBA</span>
-      </div>
-      <div class="article-body">
-        <h3 class="article-title">MBA vs DBA：內地管理層應如何選擇？深度分析兩者分別</h3>
-        <p class="article-desc">從課程定位、時間投入、學術要求及職涯回報全面比較，幫助在職管理人員選擇最合適的英國進修路徑。</p>
-        <div class="article-meta"><span>2024年8月</span><span class="article-read">閱讀全文 →</span></div>
-      </div>
-    </div>
-
-    <div class="article-card" data-cat="MBA / DBA">
-      <div class="article-img" style="background:url('https://images.unsplash.com/photo-1526129318478-62ed807ebdf9?w=500&q=70') center/cover">
-        <span class="article-cat-badge" style="background:rgba(15,26,48,.85);color:#c9a84c">MBA / DBA</span>
-      </div>
-      <div class="article-body">
-        <h3 class="article-title">英國 Russell Group 大學 DBA 申請攻略：研究計劃書如何打動審核委員會？</h3>
-        <p class="article-desc">拆解英國頂尖大學 DBA 研究計劃書的核心要素，分享如何將商業實踐經驗轉化為具說服力的學術研究方向。</p>
-        <div class="article-meta"><span>2024年7月</span><span class="article-read">閱讀全文 →</span></div>
-      </div>
-    </div>
-
-    <div class="article-card" data-cat="MBA / DBA">
+    <a href="article-mba-vs-dba.html" class="article-card" data-cat="MBA / DBA">
       <div class="article-img" style="background:url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&q=70') center/cover">
-        <span class="article-cat-badge" style="background:rgba(15,26,48,.85);color:#c9a84c">MBA / DBA</span>
+        <span class="article-cat-badge" style="background:rgba(26,39,68,.85);color:#c9a84c">MBA / DBA</span>
       </div>
       <div class="article-body">
-        <h3 class="article-title">在職進修英國 MBA：如何平衡工作、學習與家庭？實戰建議</h3>
-        <p class="article-desc">來自 Majestic 客戶的真實經驗分享：如何在繁忙工作中完成英國 MBA，並將所學即時應用於日常管理工作。</p>
-        <div class="article-meta"><span>2024年6月</span><span class="article-read">閱讀全文 →</span></div>
+        <h3 class="article-title">MBA 與 DBA：在職管理人員應如何選擇？</h3>
+        <p class="article-desc">兩者在目標、入學要求、學習方式及所需時間上的分別。</p>
+        <div class="article-meta"><span>2026年12月</span><span class="article-read">閱讀全文 →</span></div>
       </div>
-    </div>
+    </a>
 
   </div>
 </div>
@@ -311,10 +272,10 @@ footer{background:var(--navy);padding:50px 80px 28px}
 <a href="https://wa.me/85253384136" class="wa-float" target="_blank">💬</a>
 <div id="wc" onclick="this.style.display='none'" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:99999;align-items:center;justify-content:center">
   <div onclick="event.stopPropagation()" style="background:#fff;border-radius:16px;padding:32px;text-align:center;max-width:300px;width:90%">
-    <h3 style="font-size:17px;font-weight:700;color:#1a2744;margin-bottom:4px">WeChat 微信</h3>
-    <p style="font-size:12px;color:#718096;margin-bottom:14px">掃描二維碼加我為朋友</p>
+    <h3 style="font-size:18px;font-weight:700;color:#1a2744;margin-bottom:4px">WeChat 微信</h3>
+    <p style="font-size:14px;color:#718096;margin-bottom:14px">掃描二維碼加我為朋友</p>
     <img src="wechat-qr.jpg" style="width:200px;height:200px;object-fit:contain;border-radius:8px" onerror="this.style.display='none'">
-    <br><button onclick="document.getElementById('wc').style.display='none'" style="margin-top:16px;padding:9px 26px;background:#07C160;color:#fff;border:none;border-radius:20px;cursor:pointer;font-size:13px;font-weight:600">關閉</button>
+    <br><button onclick="document.getElementById('wc').style.display='none'" style="margin-top:16px;padding:9px 26px;background:#07C160;color:#fff;border:none;border-radius:20px;cursor:pointer;font-size:15px;font-weight:600">關閉</button>
   </div>
 </div>
 
