@@ -213,6 +213,19 @@ footer{background:var(--navy);padding:50px 80px 28px}
   .assess{margin-top:0}
   .footer-grid{grid-template-columns:1fr}
 }
+.sec-head{display:block;margin-bottom:40px}
+.sec-head .sec-intro{font-size:15.5px;color:var(--mid);line-height:1.8;max-width:780px;margin-top:8px;text-wrap:pretty}
+.sec-intro{text-wrap:pretty}
+.why-item{align-items:start}
+.why-item p{margin-top:3px;text-wrap:pretty}
+.aud-two{display:grid;grid-template-columns:repeat(3,1fr);column-gap:0;border-top:2px solid var(--navy)}
+.aud-two .why-item{display:grid;grid-template-columns:1fr;gap:8px;padding:26px 24px 28px;border-bottom:1px solid var(--border);border-left:1px solid var(--border);align-content:start}
+.aud-two .why-item:nth-child(3n+1){border-left:none;padding-left:0}
+.aud-two .why-item h4{flex-direction:column;align-items:flex-start;gap:12px}
+.aud-two .why-item p{margin:0}
+@media(max-width:860px){.aud-two{grid-template-columns:1fr}.aud-two .why-item{border-left:none;padding-left:0}}
+.aud-two{border-top:none;column-gap:48px;row-gap:8px}
+.aud-two .why-item,.aud-two .why-item:nth-child(3n+1){border:none;padding:18px 0 22px}
 </style>
 </head>
 <body>
@@ -333,7 +346,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
         <dt>回覆</dt><dd>一個工作天內</dd>
       </dl>
       <div>
-        <p class="sec-intro" style="margin-bottom:18px">首次諮詢免費，我們會先了解您的情況，再說明適合的方向及大約時間。</p>
+        <p class="sec-intro" style="margin-bottom:18px">首次諮詢免費，先了解您的情況，再建議適合的方向。</p>
         <a href="contact.html" class="btn-gold">預約免費諮詢</a>
       </div>
     </div>
@@ -423,5 +436,6 @@ function setLang(l){
   document.querySelectorAll('.lb').forEach(b=>b.classList.toggle('on',b.textContent.trim()===(l==='tc'?'繁':l==='sc'?'简':'EN')));
 }
 </script>
+<script src="zh-sc.js"></script>
 </body>
 </html>
