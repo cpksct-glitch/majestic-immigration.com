@@ -29,72 +29,63 @@ nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px
 .btn-nav{background:var(--navy);color:#fff;padding:9px 18px;border:none;border-radius:4px;font-size:13px;font-family:inherit;font-weight:500;cursor:pointer;text-decoration:none}
 
 /* HERO */
-.hero{position:relative;min-height:580px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0f1a30 0%,#1a2744 40%,#2a3f6f 100%);overflow:hidden}
-.hero-img{position:absolute;inset:0;background:url('hero-bg.png') center/cover;opacity:1}
-.hero-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,48,.45) 0%,rgba(15,26,48,.35) 50%,rgba(15,26,48,.55) 100%)}
-.hero-inner{position:relative;z-index:2;text-align:center;padding:60px 24px 80px;max-width:780px}
-.hero-tag{text-shadow:0 1px 8px rgba(0,0,0,.6);color:#e6c76a;font-weight:600;font-size:13px;letter-spacing:4px;margin-bottom:16px}
-.hero-h1{text-shadow:0 2px 14px rgba(0,0,0,.45);font-family:'Noto Serif TC',serif;font-size:46px;font-weight:700;color:#fff;line-height:1.3;margin-bottom:16px}
-.hero-sub{text-shadow:0 1px 8px rgba(0,0,0,.5);color:#fff;font-size:16px;line-height:1.8;margin-bottom:36px;max-width:600px;margin-left:auto;margin-right:auto}
-.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.btn-outline-w{background:rgba(15,26,48,.55);border:1.5px solid #fff;color:#fff;padding:13px 28px;border-radius:4px;font-size:15px;font-weight:500;cursor:pointer;text-decoration:none;display:inline-block}
-.btn-gold{background:var(--gold);color:#fff;padding:13px 28px;border-radius:4px;font-size:15px;font-weight:600;text-decoration:none;display:inline-block}
+.wrap{max-width:1160px;margin:0 auto;padding:0 48px}
+.hero{position:relative;min-height:600px;display:flex;align-items:center;background:var(--navy2);overflow:hidden}
+.hero-img{position:absolute;inset:0;background:url('hero-bg.png') 70% center/cover}
+.hero-img::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,26,48,.94) 0%,rgba(15,26,48,.78) 42%,rgba(15,26,48,.12) 100%)}
+.hero-inner{position:relative;z-index:2;width:100%}
+.hero-h1{font-family:'Noto Serif TC',serif;font-size:42px;font-weight:600;color:#fff;line-height:1.45;letter-spacing:.02em;max-width:620px;margin-bottom:22px}
+.hero-sub{color:rgba(255,255,255,.86);font-size:16px;line-height:1.9;max-width:520px;margin-bottom:36px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn-gold{background:var(--gold);color:var(--navy2);padding:14px 30px;border-radius:2px;font-size:15px;font-weight:700;display:inline-block}
+.btn-line{border:1px solid rgba(255,255,255,.7);color:#fff;padding:14px 30px;border-radius:2px;font-size:15px;font-weight:500;display:inline-block}
+.btn-line:hover{background:rgba(255,255,255,.1)}
 
 /* SECTIONS */
-.sec{padding:64px 80px}
-.sec-sm{padding:48px 80px}
+.sec{padding:84px 0}
 .bg-off{background:var(--off)}
-.bg-navy{background:var(--navy)}
-.tc{text-align:center}
-.sec-label{font-size:11px;letter-spacing:3px;color:var(--gold);font-weight:600;margin-bottom:8px;text-transform:uppercase}
-.sec-title{font-family:'Noto Serif TC',serif;font-size:30px;font-weight:700;color:var(--navy);margin-bottom:10px}
-.gold-line{width:40px;height:2px;background:var(--gold);margin:0 auto 36px}
-
-/* BELIEF */
-.belief-wrap{display:flex;align-items:center;justify-content:center;max-width:1000px;margin:0 auto;flex-wrap:wrap}
-.bf-item{flex:1;min-width:180px;text-align:center;padding:0 20px}
-.bf-icon{width:64px;height:64px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:26px}
-.bf-arr{color:var(--gold);font-size:20px;padding:0 4px;margin-top:-32px}
+.sec-head{display:grid;grid-template-columns:300px 1fr;gap:48px;margin-bottom:48px}
+.sec-title{font-family:'Noto Serif TC',serif;font-size:28px;font-weight:600;color:var(--navy);line-height:1.5}
+.sec-intro{font-size:15px;color:var(--mid);line-height:1.9;max-width:620px}
 
 /* SERVICES */
-.svc-grid{display:grid;grid-template-columns:repeat(4,1fr)}
-.svc-card{min-height:320px;display:flex;flex-direction:column;justify-content:flex-end;padding:28px 24px;overflow:hidden;cursor:pointer;position:relative;background-size:cover;background-position:center;transition:transform .3s}
-.svc-card:hover{transform:scale(1.02)}
-.svc-body{position:relative;z-index:2}
-.svc-flag{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.15);border:2px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;margin-bottom:12px;font-size:22px}
-.svc-card h3{font-family:'Noto Serif TC',serif;font-size:17px;font-weight:700;color:#fff;margin-bottom:12px}
-.svc-card ul{list-style:none}
-.svc-card li{font-size:12.5px;color:rgba(255,255,255,.85);padding:3px 0;display:flex;gap:7px;align-items:center}
-.svc-card li::before{content:'•';color:var(--gold)}
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:64px;row-gap:48px}
+.svc{border-top:2px solid var(--navy);padding-top:22px}
+.svc h3{font-family:'Noto Serif TC',serif;font-size:20px;font-weight:600;margin-bottom:10px}
+.svc p{font-size:14px;color:var(--mid);line-height:1.9;margin-bottom:14px;max-width:460px}
+.svc .tags{font-size:13px;color:var(--light);line-height:1.9;margin-bottom:16px}
+.svc a.more{font-size:13.5px;font-weight:600;color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:2px}
 
-/* AUDIENCE */
-.aud-grid{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;max-width:1100px;margin:0 auto}
-.aud-item{text-align:center;width:180px}
-.aud-icon{width:68px;height:68px;background:#fff;border-radius:50%;border:2px solid var(--border);display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-size:28px;box-shadow:0 2px 10px rgba(26,39,68,.07)}
-
-/* STATS */
-.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;max-width:900px;margin:0 auto;text-align:center}
-.stat-num{font-family:'Noto Serif TC',serif;font-size:26px;font-weight:700;color:var(--gold);margin-bottom:8px}
+/* WHY */
+.why-list{border-top:1px solid var(--border)}
+.why-item{display:grid;grid-template-columns:220px 1fr;gap:32px;padding:22px 0;border-bottom:1px solid var(--border)}
+.why-item h4{font-size:15px;font-weight:700;color:var(--navy)}
+.why-item p{font-size:14px;color:var(--mid);line-height:1.9}
 
 /* STORIES */
-.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.story-card{border:1px solid var(--border);border-radius:8px;padding:24px;transition:box-shadow .2s;cursor:pointer}
-.story-card:hover{box-shadow:0 4px 20px rgba(26,39,68,.1)}
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.story{border-top:1px solid var(--navy);padding-top:20px}
+.story .cat{font-size:12.5px;color:var(--gold);font-weight:600;margin-bottom:10px}
+.story h4{font-family:'Noto Serif TC',serif;font-size:17px;font-weight:600;line-height:1.6;margin-bottom:12px}
+.story p{font-size:13.5px;color:var(--mid);line-height:1.9;margin-bottom:12px}
+.story .res{border-left:2px solid var(--gold);padding-left:12px;color:var(--navy);font-weight:500}
 
 /* INSIGHTS */
-.ins-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;max-width:1100px;margin:0 auto}
-.ins-card{background:#fff;border-radius:8px;overflow:hidden;border:1px solid var(--border);cursor:pointer;transition:box-shadow .2s}
-.ins-card:hover{box-shadow:0 4px 14px rgba(26,39,68,.1)}
-.ins-thumb{height:90px;display:flex;align-items:center;justify-content:center;font-size:30px;background:var(--navy)}
+.ins-row{display:grid;grid-template-columns:110px 1fr 120px;gap:24px;padding:18px 0;border-bottom:1px solid var(--border);align-items:baseline}
+.ins-row:first-child{border-top:1px solid var(--border)}
+.ins-row .d{font-size:13px;color:var(--light)}
+.ins-row .t{font-size:15px;font-weight:500;color:var(--navy)}
+.ins-row .c{font-size:12.5px;color:var(--light);text-align:right}
+.ins-row:hover .t{color:var(--gold)}
+.more-link{font-size:13.5px;font-weight:600;color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:2px}
 
 /* CTA BAR */
-.cta-bar{background:var(--navy2);padding:40px 80px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.cta-bar h2{font-family:'Noto Serif TC',serif;font-size:22px;font-weight:700;color:#fff;margin-bottom:6px}
-.cta-bar p{font-size:13px;color:rgba(255,255,255,.7)}
+.cta{background:var(--navy2);padding:64px 0}
+.cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.cta h2{font-family:'Noto Serif TC',serif;font-size:26px;font-weight:600;color:#fff;margin-bottom:8px}
+.cta p{font-size:14px;color:rgba(255,255,255,.72);line-height:1.8}
 .cta-btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn-wa{background:#25D366;color:#fff;padding:11px 20px;border-radius:4px;font-size:13px;font-weight:600;text-decoration:none;display:inline-block}
-.btn-gold-sm{background:var(--gold);color:#fff;padding:11px 20px;border-radius:4px;font-size:13px;font-weight:600;text-decoration:none;display:inline-block}
-.btn-email{border:1.5px solid rgba(255,255,255,.4);color:#fff;padding:11px 20px;border-radius:4px;font-size:13px;font-weight:600;text-decoration:none;display:inline-block}
+.btn-wa{background:#25D366;color:#fff;padding:13px 24px;border-radius:2px;font-size:14px;font-weight:600;display:inline-block}
 
 /* FOOTER */
 footer{background:var(--navy);padding:50px 80px 28px}
@@ -115,18 +106,20 @@ footer{background:var(--navy);padding:50px 80px 28px}
 @media(max-width:960px){
   nav{padding:0 20px}
   .nav-links{display:none}
-  .sec,.cta-bar{padding-left:24px;padding-right:24px}
-  .svc-grid{grid-template-columns:1fr 1fr}
+  .wrap{padding:0 24px}
+  .sec{padding:56px 0}
+  .sec-head{grid-template-columns:1fr;gap:12px}
+  .svc-grid{grid-template-columns:1fr}
   .story-grid{grid-template-columns:1fr}
-  .ins-grid{grid-template-columns:1fr 1fr}
+  .why-item{grid-template-columns:1fr;gap:6px}
+  .ins-row{grid-template-columns:1fr;gap:4px}
+  .ins-row .c{text-align:left}
   footer{padding:40px 24px 24px}
   .footer-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:600px){
   .hero-h1{font-size:30px}
-  .svc-grid{grid-template-columns:1fr}
-  .stat-grid{grid-template-columns:1fr 1fr}
-  .ins-grid{grid-template-columns:1fr}
+  .hero-img::after{background:rgba(15,26,48,.82)}
   .footer-grid{grid-template-columns:1fr}
 }
 </style>
@@ -141,8 +134,8 @@ footer{background:var(--navy);padding:50px 80px 28px}
     <li class="nav-dropdown">
       <a href="hk-education.html" onclick="if(window.innerWidth>960){event.preventDefault();this.nextSibling.classList.toggle('open');event.stopPropagation()}">升學 ▾</a>
       <div class="nav-dd-menu">
-        <a href="hk-education.html">🇭🇰 香港升學</a>
-        <a href="uk-education.html">🇬🇧 英國升學</a>
+        <a href="hk-education.html">香港升學</a>
+        <a href="uk-education.html">英國升學</a>
       </div>
     </li>
     <li><a href="executive-education.html">在職高端教育</a></li>
@@ -152,7 +145,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
     <li><a href="contact.html">聯絡我們</a></li>
   </ul>
   <div class="nav-r">
-    <span class="nav-phone">📞 +852 5338 4136</span>
+    <span class="nav-phone">+852 5338 4136</span>
     <div class="lang-sw">
       <button class="lb on" onclick="setLang('tc')">繁</button>
       <button class="lb" onclick="setLang('sc')">简</button>
@@ -165,145 +158,145 @@ footer{background:var(--navy);padding:50px 80px 28px}
 <!-- HERO -->
 <div class="hero">
   <div class="hero-img"></div>
-  <div class="hero-inner">
-    <div class="hero-tag">教育規劃｜身份規劃｜英國進修｜家庭整體方案</div>
-    <h1 class="hero-h1">為您與家人，開創更廣闊的未來</h1>
-    <p class="hero-sub">Majestic 專注為內地專業人士及家庭提供香港升學、身份規劃及英國 MBA / DBA 進修一站式顧問服務</p>
+  <div class="wrap hero-inner">
+    <h1 class="hero-h1">為您與家人，<br>規劃更長遠的香港與國際發展</h1>
+    <p class="hero-sub">Majestic 為內地專業人士及家庭，提供香港升學、香港身份規劃及英國 MBA / DBA 進修的顧問服務。由評估、選擇方案到遞交申請，同一位顧問全程跟進。</p>
     <div class="hero-btns">
-      <a href="contact.html" class="btn-outline-w">預約免費諮詢</a>
-      <a href="about.html" class="btn-gold">了解我們</a>
+      <a href="contact.html" class="btn-gold">預約免費諮詢</a>
+      <a href="about.html" class="btn-line">了解我們</a>
     </div>
-  </div>
-</div>
-
-<!-- BELIEF -->
-<div class="sec bg-off tc">
-  <h2 style="font-family:'Noto Serif TC',serif;font-size:22px;font-weight:700;color:var(--navy);max-width:700px;margin:0 auto 44px;line-height:1.6">我們相信，每一個明智的決定，都來自充分的資訊與專業的引導</h2>
-  <div class="belief-wrap">
-    <div class="bf-item"><div class="bf-icon">🎓</div><h3 style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:8px">升學規劃</h3><p style="font-size:12px;color:var(--light);line-height:1.7">協助子女進入香港頂尖院校<br>奠定國際學術基礎</p></div>
-    <div class="bf-arr">→</div>
-    <div class="bf-item"><div class="bf-icon">🌏</div><h3 style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:8px">身份規劃</h3><p style="font-size:12px;color:var(--light);line-height:1.7">多元計劃靈活配對<br>助您一家落戶香港</p></div>
-    <div class="bf-arr">→</div>
-    <div class="bf-item"><div class="bf-icon">📚</div><h3 style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:8px">職涯發展</h3><p style="font-size:12px;color:var(--light);line-height:1.7">MBA / DBA 高端進修<br>提升管理競爭力</p></div>
-    <div class="bf-arr">→</div>
-    <div class="bf-item"><div class="bf-icon">💰</div><h3 style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:8px">財富傳承</h3><p style="font-size:12px;color:var(--light);line-height:1.7">身份配合資產規劃<br>守護家族長遠利益</p></div>
   </div>
 </div>
 
 <!-- SERVICES -->
-<div class="sec tc" style="padding-bottom:28px">
-  <div class="sec-label">CORE SERVICES</div>
-  <h2 class="sec-title">四大核心服務</h2>
-  <div class="gold-line"></div>
+<div class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">服務範圍</h2>
+      <p class="sec-intro">教育與身份規劃互相關連。我們先了解您的家庭與目標，再決定先走哪一步，避免各自為政、浪費時間與費用。</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc">
+        <h3>香港升學</h3>
+        <p>協助內地學生申請香港八大及其他院校的副學士、學士、碩士及博士課程，包括選校、文書、面試及赴港安排。</p>
+        <div class="tags">本科 / 碩士 / 博士 / 非本地生簽證</div>
+        <a href="hk-education.html" class="more">了解香港升學</a>
+      </div>
+      <div class="svc">
+        <h3>香港身份規劃</h3>
+        <p>按學歷、工作經驗及資產狀況，配對最合適的申請途徑，並說明各計劃的要求、審批時間及風險。</p>
+        <div class="tags">高才通 TTPS / 優才 QMAS / CIES / 輸入內地人才 IANG</div>
+        <a href="identity-investment.html" class="more">了解身份規劃</a>
+      </div>
+      <div class="svc">
+        <h3>英國 MBA / DBA</h3>
+        <p>為在職管理層介紹英國大學的 MBA 及 DBA 課程，按學習模式、時間及預算，協助比較及申請。</p>
+        <div class="tags">在職進修 / 兼讀 / 遙距及面授</div>
+        <a href="uk-education.html" class="more">了解英國進修</a>
+      </div>
+      <div class="svc">
+        <h3>家庭整體規劃</h3>
+        <p>將子女升學、配偶及父母身份、家庭資產安排放在同一個時間表內，由同一位顧問統籌。</p>
+        <div class="tags">子女教育 / 家庭成員身份 / 來港安頓</div>
+        <a href="contact.html" class="more">預約諮詢</a>
+      </div>
+    </div>
+  </div>
 </div>
-<div class="svc-grid">
-  <div class="svc-card" style="background:linear-gradient(160deg,rgba(26,39,68,.88),rgba(42,63,111,.85)),url('https://images.unsplash.com/photo-1474181487882-5abf3f0ba6c2?w=600&q=80') center/cover">
-    <div class="svc-body">
-      <div class="svc-flag">🇭🇰</div>
-      <h3>香港升學</h3>
-      <ul><li>副學士、學士、碩士課程</li><li>內地學生赴港全程支援</li><li>選校定位、文書、面試培訓</li><li>香港八大名校申請指導</li></ul>
+
+<!-- WHY -->
+<div class="sec bg-off">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">我們的工作方式</h2>
+      <p class="sec-intro">Majestic 規模精簡，客戶不會被轉交給不同部門。以下是我們對每位客戶的做法。</p>
     </div>
-  </div>
-  <div class="svc-card" style="background:linear-gradient(160deg,rgba(15,26,48,.88),rgba(26,39,68,.85)),url('https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80') center/cover">
-    <div class="svc-body">
-      <div class="svc-flag">🌏</div>
-      <h3>香港身份規劃</h3>
-      <ul><li>高才通計劃（TTPS）</li><li>優秀人才入境計劃（QMAS）</li><li>新資本投資者入境計劃（CIES）</li><li>輸入內地人才計劃（IANG）</li></ul>
-    </div>
-  </div>
-  <div class="svc-card" style="background:linear-gradient(160deg,rgba(30,58,95,.88),rgba(45,84,136,.85)),url('https://images.unsplash.com/photo-1526129318478-62ed807ebdf9?w=600&q=80') center/cover">
-    <div class="svc-body">
-      <div class="svc-flag">🇬🇧</div>
-      <h3>英國高端進修</h3>
-      <ul><li>MBA 工商管理碩士</li><li>DBA 工商管理博士</li><li>與英國知名大學合作</li><li>在職進修，靈活學習模式</li></ul>
-    </div>
-  </div>
-  <div class="svc-card" style="background:linear-gradient(160deg,rgba(122,96,32,.88),rgba(184,151,62,.82)),url('https://images.unsplash.com/photo-1511895426328-dc8714191011?w=600&q=80') center/cover">
-    <div class="svc-body">
-      <div class="svc-flag">👨‍👩‍👧‍👦</div>
-      <h3>家庭整體規劃</h3>
-      <ul><li>教育 × 身份 × 資產三位一體</li><li>子女升學路徑長遠規劃</li><li>家庭成員身份配套安排</li><li>移居香港生活全程支援</li></ul>
+    <div class="why-list">
+      <div class="why-item"><h4>專屬顧問，全程跟進</h4><p>由同一位顧問負責評估、策劃及申請，客戶不需要重複說明個人背景。</p></div>
+      <div class="why-item"><h4>先評估，再提出方案</h4><p>首次諮詢免費。我們會明確說明哪個計劃適合、哪個不適合，包括成功機會較低的情況。</p></div>
+      <div class="why-item"><h4>收費清晰</h4><p>服務範圍及收費在簽約前以書面列明，不設隱藏收費。</p></div>
+      <div class="why-item"><h4>一個工作天內回覆</h4><p>查詢經 WhatsApp、微信、電話或表格提交，我們於一個工作天內跟進。</p></div>
     </div>
   </div>
 </div>
 
 <!-- AUDIENCE -->
-<div class="sec bg-off tc">
-  <div class="sec-label">WHO WE SERVE</div>
-  <h2 class="sec-title">我們服務的客戶</h2>
-  <div class="gold-line"></div>
-  <div class="aud-grid">
-    <div class="aud-item"><div class="aud-icon">🏢</div><h4 style="font-size:13.5px;font-weight:700;margin-bottom:6px">內地企業家</h4><p style="font-size:12px;color:var(--light);line-height:1.5">希望為家庭取得香港身份<br>拓展國際商業版圖</p></div>
-    <div class="aud-item"><div class="aud-icon">👔</div><h4 style="font-size:13.5px;font-weight:700;margin-bottom:6px">專業管理人員</h4><p style="font-size:12px;color:var(--light);line-height:1.5">尋求 MBA / DBA 進修<br>突破事業發展瓶頸</p></div>
-    <div class="aud-item"><div class="aud-icon">🎓</div><h4 style="font-size:13.5px;font-weight:700;margin-bottom:6px">學生及家長</h4><p style="font-size:12px;color:var(--light);line-height:1.5">內地高中生赴港升學<br>進入香港八大名校</p></div>
-    <div class="aud-item"><div class="aud-icon">💼</div><h4 style="font-size:13.5px;font-weight:700;margin-bottom:6px">高淨值人士</h4><p style="font-size:12px;color:var(--light);line-height:1.5">透過 CIES 投資移民<br>完成香港身份規劃</p></div>
-    <div class="aud-item"><div class="aud-icon">🌐</div><h4 style="font-size:13.5px;font-weight:700;margin-bottom:6px">跨境家庭</h4><p style="font-size:12px;color:var(--light);line-height:1.5">子女教育、身份安排<br>資產配置一站解決</p></div>
-  </div>
-</div>
-
-<!-- STATS -->
-<div style="background:var(--navy);padding:48px 80px">
-  <div class="stat-grid">
-    <div><div class="stat-num">4大計劃</div><div style="font-size:13px;color:rgba(255,255,255,.7);line-height:1.5">覆蓋全部香港身份申請計劃</div></div>
-    <div><div class="stat-num">一站式</div><div style="font-size:13px;color:rgba(255,255,255,.7);line-height:1.5">升學 × 身份 × 進修整合服務</div></div>
-    <div><div class="stat-num">香港·英國</div><div style="font-size:13px;color:rgba(255,255,255,.7);line-height:1.5">連接本地及英國優質資源</div></div>
-    <div><div class="stat-num">一對一</div><div style="font-size:13px;color:rgba(255,255,255,.7);line-height:1.5">每位客戶專屬顧問全程跟進</div></div>
+<div class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">我們服務的客戶</h2>
+      <p class="sec-intro">客戶以內地專業人士及其家庭為主，以下是最常見的情況。</p>
+    </div>
+    <div class="why-list">
+      <div class="why-item"><h4>內地企業家</h4><p>希望為家庭取得香港身份，並同步安排子女教育及資產配置。</p></div>
+      <div class="why-item"><h4>專業及管理人員</h4><p>具備學歷及工作經驗，考慮高才通、優才或輸入內地人才計劃，或進修 MBA / DBA。</p></div>
+      <div class="why-item"><h4>學生及家長</h4><p>內地高中或本科生計劃赴港升學，需要選校、申請及簽證協助。</p></div>
+      <div class="why-item"><h4>高淨值家庭</h4><p>評估 CIES 投資入境計劃，並與家庭整體規劃配合。</p></div>
+    </div>
   </div>
 </div>
 
 <!-- SUCCESS STORIES -->
-<div class="sec">
-  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:32px">
-    <h2 style="font-family:'Noto Serif TC',serif;font-size:26px;font-weight:700;color:var(--navy)">成功案例</h2>
-    <a href="success-stories.html" style="font-size:13px;color:var(--gold);font-weight:600">瀏覽更多案例 ›</a>
-  </div>
-  <div class="story-grid">
-    <div class="story-card">
-      <div style="font-size:11px;color:var(--gold);font-weight:700;letter-spacing:1px;margin-bottom:8px">CIES 投資移民</div>
-      <h4 style="font-size:15px;font-weight:700;color:var(--navy);line-height:1.5;margin-bottom:10px">深圳企業家透過 CIES 成功取得香港居留權</h4>
-      <p style="font-size:13px;color:var(--mid);line-height:1.7;margin-bottom:10px">客戶為深圳科技企業創辦人，持有大量資產，希望為家庭取得香港身份，同時安排子女入讀香港國際學校。</p>
-      <p style="font-size:12.5px;color:var(--gold);font-weight:600">✅ 約8個月完成申請，全家成功獲批，子女入讀知名國際學校</p>
+<div class="sec bg-off">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">成功案例</h2>
+      <p class="sec-intro">以下為部分已完成個案的摘要，客戶資料已作匿名處理。</p>
     </div>
-    <div class="story-card">
-      <div style="font-size:11px;color:var(--gold);font-weight:700;letter-spacing:1px;margin-bottom:8px">優才計劃 QMAS</div>
-      <h4 style="font-size:15px;font-weight:700;color:var(--navy);line-height:1.5;margin-bottom:10px">上海金融高管成功申請優才計劃</h4>
-      <p style="font-size:13px;color:var(--mid);line-height:1.7;margin-bottom:10px">客戶為上海某大型銀行副總裁，持有海外名校碩士學位，希望透過優才計劃移居香港發展事業。</p>
-      <p style="font-size:12.5px;color:var(--gold);font-weight:600">✅ 成功獲批優才計劃，全家移居香港，子女入讀本地名校</p>
+    <div class="story-grid">
+      <div class="story">
+        <div class="cat">CIES 投資入境計劃</div>
+        <h4>深圳企業家全家取得香港居留權</h4>
+        <p>客戶為深圳科技企業創辦人，希望為家庭取得香港身份，同時安排子女入讀香港國際學校。</p>
+        <p class="res">約 8 個月完成申請，全家獲批，子女入讀國際學校。</p>
+      </div>
+      <div class="story">
+        <div class="cat">優才計劃 QMAS</div>
+        <h4>上海金融管理人員成功申請優才</h4>
+        <p>客戶任職上海大型銀行，持海外名校碩士學位，計劃移居香港發展事業。</p>
+        <p class="res">獲批優才計劃，全家來港，子女入讀本地學校。</p>
+      </div>
+      <div class="story">
+        <div class="cat">英國 DBA</div>
+        <h4>內地企業二代完成英國 DBA</h4>
+        <p>廣州製造業企業接班人，透過 DBA 提升管理及研究能力，配合企業轉型。</p>
+        <p class="res">入讀英國大學 DBA，現任集團執行董事。</p>
+      </div>
     </div>
-    <div class="story-card">
-      <div style="font-size:11px;color:var(--gold);font-weight:700;letter-spacing:1px;margin-bottom:8px">英國 DBA</div>
-      <h4 style="font-size:15px;font-weight:700;color:var(--navy);line-height:1.5;margin-bottom:10px">內地企業家完成英國 DBA，晉升集團董事</h4>
-      <p style="font-size:13px;color:var(--mid);line-height:1.7;margin-bottom:10px">廣州製造業企業二代接班人，希望透過 DBA 提升管理能力及學術背景，為企業轉型做準備。</p>
-      <p style="font-size:12.5px;color:var(--gold);font-weight:600">✅ 成功入讀英國知名大學 DBA，現已晉升集團執行董事</p>
-    </div>
+    <p style="margin-top:36px"><a href="success-stories.html" class="more-link">瀏覽更多案例</a></p>
   </div>
 </div>
 
 <!-- INSIGHTS -->
-<div class="sec bg-off">
-  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:32px">
-    <h2 style="font-family:'Noto Serif TC',serif;font-size:26px;font-weight:700;color:var(--navy)">最新資訊</h2>
-    <a href="insights.html" style="font-size:13px;color:var(--gold);font-weight:600">瀏覽更多文章 ›</a>
-  </div>
-  <div class="ins-grid">
-    <div class="ins-card"><div class="ins-thumb">📋</div><div style="padding:14px"><h4 style="font-size:12.5px;font-weight:700;color:var(--navy);line-height:1.5;margin-bottom:6px">高才通計劃 2025：最新配額及申請攻略</h4><div style="font-size:10.5px;color:var(--light)">2024年10月</div></div></div>
-    <div class="ins-card"><div class="ins-thumb">🏦</div><div style="padding:14px"><h4 style="font-size:12.5px;font-weight:700;color:var(--navy);line-height:1.5;margin-bottom:6px">CIES 詳解：3000萬港元如何配置？</h4><div style="font-size:10.5px;color:var(--light)">2024年9月</div></div></div>
-    <div class="ins-card"><div class="ins-thumb">🎓</div><div style="padding:14px"><h4 style="font-size:12.5px;font-weight:700;color:var(--navy);line-height:1.5;margin-bottom:6px">香港八大 2025 年入學要求全面更新</h4><div style="font-size:10.5px;color:var(--light)">2024年9月</div></div></div>
-    <div class="ins-card"><div class="ins-thumb">📚</div><div style="padding:14px"><h4 style="font-size:12.5px;font-weight:700;color:var(--navy);line-height:1.5;margin-bottom:6px">MBA vs DBA：內地管理層應如何選擇？</h4><div style="font-size:10.5px;color:var(--light)">2024年8月</div></div></div>
-    <div class="ins-card"><div class="ins-thumb">🌏</div><div style="padding:14px"><h4 style="font-size:12.5px;font-weight:700;color:var(--navy);line-height:1.5;margin-bottom:6px">優才計劃 vs 高才通：兩大計劃深度比較</h4><div style="font-size:10.5px;color:var(--light)">2024年8月</div></div></div>
+<div class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">最新資訊</h2>
+      <p class="sec-intro">整理香港升學及身份計劃的政策與申請要點。</p>
+    </div>
+    <div>
+      <a href="insights.html" class="ins-row"><span class="d">2024年10月</span><span class="t">高才通計劃 2025：最新配額及申請攻略</span><span class="c">身份規劃</span></a>
+      <a href="insights.html" class="ins-row"><span class="d">2024年9月</span><span class="t">CIES 詳解：3000 萬港元如何配置？</span><span class="c">身份規劃</span></a>
+      <a href="insights.html" class="ins-row"><span class="d">2024年9月</span><span class="t">香港八大 2025 年入學要求全面更新</span><span class="c">升學資訊</span></a>
+      <a href="insights.html" class="ins-row"><span class="d">2024年8月</span><span class="t">MBA vs DBA：內地管理層應如何選擇？</span><span class="c">MBA / DBA</span></a>
+      <a href="insights.html" class="ins-row"><span class="d">2024年8月</span><span class="t">優才計劃 vs 高才通：兩大計劃深度比較</span><span class="c">身份規劃</span></a>
+    </div>
+    <p style="margin-top:28px"><a href="insights.html" class="more-link">瀏覽更多文章</a></p>
   </div>
 </div>
 
 <!-- CTA -->
-<div class="cta-bar">
-  <div>
-    <h2>立即預約免費諮詢</h2>
-    <p>我們的顧問將為您分析最適合的升學或身份規劃方案，全程保密</p>
-  </div>
-  <div class="cta-btns">
-    <a href="https://wa.me/85253384136" target="_blank" class="btn-wa">💬 WhatsApp 查詢</a>
-    <a href="contact.html" class="btn-gold-sm">預約免費諮詢</a>
-    <a href="mailto:info@majestic-immigration.com" class="btn-email">✉ 電郵聯絡</a>
+<div class="cta">
+  <div class="wrap">
+    <div>
+      <h2>預約免費諮詢</h2>
+      <p>顧問會先了解您的情況，再說明適合的升學或身份規劃方向。所有資料保密。</p>
+    </div>
+    <div class="cta-btns">
+      <a href="https://wa.me/85253384136" target="_blank" class="btn-wa">WhatsApp 查詢</a>
+      <a href="contact.html" class="btn-gold">預約諮詢</a>
+      <a href="mailto:info@majestic-immigration.com" class="btn-line">電郵聯絡</a>
+    </div>
   </div>
 </div>
 
@@ -315,7 +308,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
       <p class="ft">以專業與誠信，為內地專業人士及家庭<br>提供香港升學、身份規劃及英國進修服務</p>
       <div class="social-row">
         <a href="https://www.facebook.com/Magesticeduvisa/" target="_blank" class="sb">f</a>
-        <a href="https://wa.me/85253384136" target="_blank" class="sb" style="background:#25D366;border-color:#25D366;color:#fff">💬</a>
+        <a href="https://wa.me/85253384136" target="_blank" class="sb" style="background:#25D366;border-color:#25D366;color:#fff">W</a>
         <a href="https://www.instagram.com/majestic_educationhk/" target="_blank" class="sb" style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);border:none;color:#fff">ig</a>
         <a href="javascript:void(0)" onclick="document.getElementById('wc').style.display='flex'" class="sb" style="background:#07C160;border-color:#07C160;color:#fff">微</a>
       </div>
@@ -343,10 +336,10 @@ footer{background:var(--navy);padding:50px 80px 28px}
     <div class="footer-col">
       <h4>聯絡資訊</h4>
       <ul>
-        <li><a href="tel:+85253384136">📞 +852 5338 4136</a></li>
-        <li><a href="tel:+85237411209">📞 +852 3741 1209</a></li>
-        <li><a href="mailto:info@majestic-immigration.com">✉ info@majestic-immigration.com</a></li>
-        <li><a href="#">📍 RM 3805, 38/F ONE MIDTOWN<br>11 Hoi Shing Rd, Tsuen Wan, HK</a></li>
+        <li><a href="tel:+85253384136">+852 5338 4136</a></li>
+        <li><a href="tel:+85237411209">+852 3741 1209</a></li>
+        <li><a href="mailto:info@majestic-immigration.com">info@majestic-immigration.com</a></li>
+        <li><a href="#">RM 3805, 38/F ONE MIDTOWN<br>11 Hoi Shing Rd, Tsuen Wan, HK</a></li>
       </ul>
     </div>
   </div>
