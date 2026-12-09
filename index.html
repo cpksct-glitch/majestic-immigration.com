@@ -79,6 +79,52 @@ nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px
 .ins-row:hover .t{color:var(--gold)}
 .more-link{font-size:13.5px;font-weight:600;color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:2px}
 
+
+/* ASSESS STRIP */
+.assess{position:relative;z-index:5;margin-top:-56px}
+.assess-grid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;box-shadow:0 10px 36px rgba(15,26,48,.14);border-top:3px solid var(--gold)}
+.assess a{padding:26px 28px;border-right:1px solid var(--border);display:block;transition:background .2s}
+.assess a:last-child{border-right:none}
+.assess a:hover{background:var(--off)}
+.assess b{display:block;font-family:'Noto Serif TC',serif;font-size:17px;font-weight:600;color:var(--navy);margin-bottom:6px}
+.assess span{font-size:13px;color:var(--mid);line-height:1.7;display:block}
+
+/* PHOTO TILES */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.tile{position:relative;min-height:440px;display:flex;flex-direction:column;justify-content:flex-end;padding:30px 26px;color:#fff;background-size:cover}
+.tile::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,48,.15) 0%,rgba(15,26,48,.88) 72%)}
+.tile>*{position:relative}
+.tile h3{font-family:'Noto Serif TC',serif;font-size:21px;font-weight:600;margin-bottom:10px}
+.tile p{font-size:13.5px;line-height:1.85;color:rgba(255,255,255,.88);margin-bottom:12px}
+.tile ul{list-style:none;margin-bottom:16px;border-top:1px solid rgba(255,255,255,.25);padding-top:10px}
+.tile li{font-size:12.5px;color:rgba(255,255,255,.8);padding:3px 0}
+.tile a{font-size:13.5px;font-weight:600;color:#fff;border-bottom:1px solid var(--gold);align-self:flex-start;padding-bottom:2px}
+
+/* FACTS */
+.facts{background:var(--navy);padding:44px 0}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:0 28px;border-left:1px solid rgba(255,255,255,.18)}
+.fact:first-child{border-left:none;padding-left:0}
+.fact b{display:block;font-family:'Noto Serif TC',serif;font-size:28px;font-weight:600;color:var(--gold);margin-bottom:6px}
+.fact span{font-size:13px;color:rgba(255,255,255,.75);line-height:1.7}
+
+/* PLAN TABLE */
+.plan{width:100%;border-collapse:collapse;font-size:14px}
+.plan th{text-align:left;font-size:12.5px;font-weight:600;color:var(--light);padding:0 20px 12px 0;border-bottom:2px solid var(--navy)}
+.plan td{padding:20px 20px 20px 0;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.85;color:var(--mid)}
+.plan td:first-child{font-family:'Noto Serif TC',serif;font-size:16px;font-weight:600;color:var(--navy);width:200px}
+.plan td:first-child small{display:block;font-family:'Noto Sans TC',sans-serif;font-size:12px;font-weight:400;color:var(--light)}
+.plan-note{font-size:12.5px;color:var(--light);margin-top:16px}
+
+/* PROCESS */
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--navy)}
+.proc div{padding:24px 28px 0 0}
+.proc em{font-style:normal;font-family:'Noto Serif TC',serif;font-size:30px;color:var(--gold);font-weight:600;display:block;margin-bottom:8px}
+.proc b{display:block;font-size:15px;margin-bottom:6px;color:var(--navy)}
+.proc span{font-size:13.5px;color:var(--mid);line-height:1.85}
+
+.aud-two{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}
+
 /* CTA BAR */
 .cta{background:var(--navy2);padding:64px 0}
 .cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
@@ -110,6 +156,13 @@ footer{background:var(--navy);padding:50px 80px 28px}
   .sec{padding:56px 0}
   .sec-head{grid-template-columns:1fr;gap:12px}
   .svc-grid{grid-template-columns:1fr}
+  .assess-grid,.tiles,.facts-grid,.proc{grid-template-columns:1fr 1fr}
+  .assess a{border-bottom:1px solid var(--border)}
+  .fact{padding:14px 20px;border-left:none}
+  .aud-two{grid-template-columns:1fr}
+  .plan,.plan tbody,.plan tr,.plan td{display:block}
+  .plan thead{display:none}
+  .plan td:first-child{width:auto;padding-bottom:4px;border-bottom:none}
   .story-grid{grid-template-columns:1fr}
   .why-item{grid-template-columns:1fr;gap:6px}
   .ins-row{grid-template-columns:1fr;gap:4px}
@@ -120,6 +173,8 @@ footer{background:var(--navy);padding:50px 80px 28px}
 @media(max-width:600px){
   .hero-h1{font-size:30px}
   .hero-img::after{background:rgba(15,26,48,.82)}
+  .assess-grid,.tiles,.facts-grid,.proc{grid-template-columns:1fr}
+  .assess{margin-top:0}
   .footer-grid{grid-template-columns:1fr}
 }
 </style>
@@ -168,44 +223,96 @@ footer{background:var(--navy);padding:50px 80px 28px}
   </div>
 </div>
 
+<!-- ASSESS STRIP -->
+<div class="assess"><div class="wrap"><div class="assess-grid">
+  <a href="hk-education.html"><b>香港升學</b><span>八大院校本科、碩士、博士申請</span></a>
+  <a href="identity-investment.html"><b>香港身份規劃</b><span>高才通 / 優才 / CIES / IANG</span></a>
+  <a href="uk-education.html"><b>英國 MBA / DBA</b><span>在職管理層高端進修</span></a>
+  <a href="contact.html"><b>免費評估</b><span>一個工作天內由顧問回覆</span></a>
+</div></div></div>
+
 <!-- SERVICES -->
-<div class="sec">
+<div class="sec" style="padding-bottom:0">
   <div class="wrap">
     <div class="sec-head">
       <h2 class="sec-title">服務範圍</h2>
       <p class="sec-intro">教育與身份規劃互相關連。我們先了解您的家庭與目標，再決定先走哪一步，避免各自為政、浪費時間與費用。</p>
     </div>
-    <div class="svc-grid">
-      <div class="svc">
-        <h3>香港升學</h3>
-        <p>協助內地學生申請香港八大及其他院校的副學士、學士、碩士及博士課程，包括選校、文書、面試及赴港安排。</p>
-        <div class="tags">本科 / 碩士 / 博士 / 非本地生簽證</div>
-        <a href="hk-education.html" class="more">了解香港升學</a>
-      </div>
-      <div class="svc">
-        <h3>香港身份規劃</h3>
-        <p>按學歷、工作經驗及資產狀況，配對最合適的申請途徑，並說明各計劃的要求、審批時間及風險。</p>
-        <div class="tags">高才通 TTPS / 優才 QMAS / CIES / 輸入內地人才 IANG</div>
-        <a href="identity-investment.html" class="more">了解身份規劃</a>
-      </div>
-      <div class="svc">
-        <h3>英國 MBA / DBA</h3>
-        <p>為在職管理層介紹英國大學的 MBA 及 DBA 課程，按學習模式、時間及預算，協助比較及申請。</p>
-        <div class="tags">在職進修 / 兼讀 / 遙距及面授</div>
-        <a href="uk-education.html" class="more">了解英國進修</a>
-      </div>
-      <div class="svc">
-        <h3>家庭整體規劃</h3>
-        <p>將子女升學、配偶及父母身份、家庭資產安排放在同一個時間表內，由同一位顧問統籌。</p>
-        <div class="tags">子女教育 / 家庭成員身份 / 來港安頓</div>
-        <a href="contact.html" class="more">預約諮詢</a>
-      </div>
+  </div>
+  <div class="tiles">
+    <div class="tile" style="background-image:url('hero-bg.png');background-position:2% center">
+      <h3>香港升學</h3>
+      <p>協助內地學生申請香港八大及其他院校，由選校、文書、面試到赴港簽證。</p>
+      <ul><li>本科 / 碩士 / 博士</li><li>非本地生簽證安排</li><li>面試及文書指導</li></ul>
+      <a href="hk-education.html">了解香港升學</a>
+    </div>
+    <div class="tile" style="background-image:url('hero-bg.png');background-position:30% center">
+      <h3>香港身份規劃</h3>
+      <p>按學歷、經驗及資產狀況，配對最合適的申請途徑，並說明要求、時間及風險。</p>
+      <ul><li>高才通 TTPS</li><li>優才計劃 QMAS</li><li>CIES / 輸入內地人才 IANG</li></ul>
+      <a href="identity-investment.html">了解身份規劃</a>
+    </div>
+    <div class="tile" style="background-image:url('hero-bg.png');background-position:92% center">
+      <h3>英國 MBA / DBA</h3>
+      <p>為在職管理層介紹英國大學課程，按學習模式、時間及預算協助比較及申請。</p>
+      <ul><li>MBA 工商管理碩士</li><li>DBA 工商管理博士</li><li>兼讀 / 遙距及面授</li></ul>
+      <a href="uk-education.html">了解英國進修</a>
+    </div>
+    <div class="tile" style="background-image:url('hero-bg.png');background-position:62% center">
+      <h3>家庭整體規劃</h3>
+      <p>將子女升學、家庭成員身份及資產安排放在同一時間表內，由同一位顧問統籌。</p>
+      <ul><li>子女教育路徑</li><li>配偶及父母身份</li><li>來港安頓支援</li></ul>
+      <a href="contact.html">預約諮詢</a>
+    </div>
+  </div>
+</div>
+
+<!-- FACTS -->
+<div class="facts"><div class="wrap"><div class="facts-grid">
+  <div class="fact"><b>4 項</b><span>主要香港身份計劃<br>均可提供評估及申請協助</span></div>
+  <div class="fact"><b>8 所</b><span>香港資助大學<br>申請指導</span></div>
+  <div class="fact"><b>1 對 1</b><span>專屬顧問<br>由評估跟進至完成</span></div>
+  <div class="fact"><b>1 個工作天</b><span>查詢後的<br>顧問回覆時間</span></div>
+</div></div></div>
+
+<!-- PLAN TABLE -->
+<div class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">香港身份計劃一覽</h2>
+      <p class="sec-intro">四個主要途徑的基本分別。每個個案要求不同，實際資格需經顧問評估，並以香港入境事務處最新公佈為準。</p>
+    </div>
+    <table class="plan">
+      <thead><tr><th>計劃</th><th>適合對象</th><th>基本要求</th></tr></thead>
+      <tbody>
+        <tr><td>高才通<small>TTPS</small></td><td>高收入人士、全球百大院校畢業生</td><td>A 類：上一年度年薪達港幣 250 萬元或以上。B 類：百大院校學士學位，加上近年 3 年工作經驗。C 類：百大院校學士學位，工作經驗少於 3 年。</td></tr>
+        <tr><td>優才計劃<small>QMAS</small></td><td>具備才能或技能的專業人士</td><td>綜合計分制，按年齡、學歷、工作經驗、語言能力及家庭背景評分，申請時不需要先有僱主聘用。</td></tr>
+        <tr><td>新資本投資者入境計劃<small>CIES</small></td><td>高淨值人士</td><td>淨資產不少於港幣 3,000 萬元，並投資於政府許可的金融資產及相關項目。</td></tr>
+        <tr><td>輸入內地人才計劃<small>IANG / ASMTP</small></td><td>有香港僱主聘用的內地人才</td><td>須獲香港企業聘用，從事本港有需要的專業職位，視乎職位及資歷而定。</td></tr>
+      </tbody>
+    </table>
+    <p class="plan-note">以上資料僅供參考，不構成法律或移民意見。<a href="identity-investment.html" class="more-link" style="margin-left:12px">查看各計劃詳情</a></p>
+  </div>
+</div>
+
+<!-- PROCESS -->
+<div class="sec bg-off">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">服務流程</h2>
+      <p class="sec-intro">由首次聯絡到完成申請，每個階段都有明確交付，並由同一位顧問跟進。</p>
+    </div>
+    <div class="proc">
+      <div><em>1</em><b>免費評估</b><span>了解學歷、工作、家庭及資產狀況，初步判斷可行途徑。</span></div>
+      <div><em>2</em><b>方案與報價</b><span>列出建議方案、時間表及收費，簽約前以書面說明。</span></div>
+      <div><em>3</em><b>準備及遞交</b><span>協助整理文件、撰寫文書及遞交申請，並跟進補件要求。</span></div>
+      <div><em>4</em><b>跟進至完成</b><span>獲批後協助後續手續，包括來港安頓及子女入學安排。</span></div>
     </div>
   </div>
 </div>
 
 <!-- WHY -->
-<div class="sec bg-off">
+<div class="sec">
   <div class="wrap">
     <div class="sec-head">
       <h2 class="sec-title">我們的工作方式</h2>
@@ -221,13 +328,13 @@ footer{background:var(--navy);padding:50px 80px 28px}
 </div>
 
 <!-- AUDIENCE -->
-<div class="sec">
+<div class="sec bg-off">
   <div class="wrap">
     <div class="sec-head">
       <h2 class="sec-title">我們服務的客戶</h2>
       <p class="sec-intro">客戶以內地專業人士及其家庭為主，以下是最常見的情況。</p>
     </div>
-    <div class="why-list">
+    <div class="why-list aud-two">
       <div class="why-item"><h4>內地企業家</h4><p>希望為家庭取得香港身份，並同步安排子女教育及資產配置。</p></div>
       <div class="why-item"><h4>專業及管理人員</h4><p>具備學歷及工作經驗，考慮高才通、優才或輸入內地人才計劃，或進修 MBA / DBA。</p></div>
       <div class="why-item"><h4>學生及家長</h4><p>內地高中或本科生計劃赴港升學，需要選校、申請及簽證協助。</p></div>
@@ -237,7 +344,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
 </div>
 
 <!-- SUCCESS STORIES -->
-<div class="sec bg-off">
+<div class="sec">
   <div class="wrap">
     <div class="sec-head">
       <h2 class="sec-title">成功案例</h2>
@@ -268,7 +375,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
 </div>
 
 <!-- INSIGHTS -->
-<div class="sec">
+<div class="sec bg-off">
   <div class="wrap">
     <div class="sec-head">
       <h2 class="sec-title">最新資訊</h2>
