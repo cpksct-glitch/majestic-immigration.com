@@ -194,14 +194,17 @@ footer{background:var(--navy);padding:50px 80px 28px}
     <h2 class="form-title">預約免費諮詢</h2>
     <p class="form-sub">填寫以下表格，我們的顧問將於一個工作天內與您聯繫，安排免費諮詢時間。</p>
 
+    <form name="consultation" method="POST" action="/contact.html" data-netlify="true" netlify-honeypot="bot-field" onsubmit="return submitForm(event)">
+    <input type="hidden" name="form-name" value="consultation">
+    <p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
     <div class="form-row">
-      <div class="form-group"><label>姓名 *</label><input type="text" placeholder="您的姓名"></div>
-      <div class="form-group"><label>電話 *</label><input type="tel" placeholder="+86 / +852"></div>
+      <div class="form-group"><label>姓名 *</label><input type="text" name="name" required placeholder="您的姓名"></div>
+      <div class="form-group"><label>電話 *</label><input type="tel" name="phone" required placeholder="+86 / +852"></div>
     </div>
     <div class="form-row">
-      <div class="form-group"><label>電郵</label><input type="email" placeholder="your@email.com"></div>
+      <div class="form-group"><label>電郵</label><input type="email" name="email" placeholder="your@email.com"></div>
       <div class="form-group"><label>聯絡方式偏好</label>
-        <select>
+        <select name="contact_preference">
           <option>WhatsApp</option>
           <option>WeChat</option>
           <option>電話</option>
@@ -210,7 +213,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
       </div>
     </div>
     <div class="form-group"><label>諮詢服務 *</label>
-      <select>
+      <select name="service" required>
         <option value="">請選擇服務類別</option>
         <option>香港身份規劃（高才通 / 優才 / CIES / IANG）</option>
         <option>香港升學（本科 / 碩士 / 博士）</option>
@@ -220,10 +223,11 @@ footer{background:var(--navy);padding:50px 80px 28px}
       </select>
     </div>
     <div class="form-group"><label>簡述您的情況或問題</label>
-      <textarea placeholder="例如：我希望了解高才通計劃的申請資格，我目前在上海工作，畢業於..."></textarea>
+      <textarea name="message" placeholder="例如：我希望了解高才通計劃的申請資格，我目前在上海工作，畢業於..."></textarea>
     </div>
     <p class="form-note">🔒 您的個人資料將嚴格保密，僅用於安排諮詢服務，不會用於任何其他用途。</p>
-    <button class="submit-btn" onclick="submitForm()">提交諮詢申請</button>
+    <button class="submit-btn" type="submit">提交諮詢申請</button>
+    </form>
     <div class="success-msg" id="success-msg">✅ 感謝您的查詢！我們的顧問將於一個工作天內與您聯繫。</div>
   </div>
 </div>
@@ -300,9 +304,17 @@ footer{background:var(--navy);padding:50px 80px 28px}
 </div>
 <script>
 document.addEventListener('click',function(e){if(!e.target.closest('.nav-dropdown'))document.querySelectorAll('.nav-dd-menu').forEach(m=>m.classList.remove('open'));});
-function submitForm(){
-  document.getElementById('success-msg').style.display='block';
-  window.scrollTo({top:document.querySelector('.submit-btn').offsetTop,behavior:'smooth'});
+function submitForm(e){
+  e.preventDefault();
+  var f=e.target, btn=f.querySelector('.submit-btn'), ok=document.getElementById('success-msg');
+  btn.disabled=true; btn.textContent='提交中...';
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},
+    body:new URLSearchParams(new FormData(f)).toString()})
+  .then(function(r){ if(!r.ok) throw new Error(r.status);
+    ok.style.display='block'; f.reset(); btn.textContent='已提交'; })
+  .catch(function(){ btn.disabled=false; btn.textContent='提交諮詢申請';
+    alert('提交失敗，請改用 WhatsApp 或電話聯絡我們，謝謝。'); });
+  return false;
 }
 </script>
 </body>
