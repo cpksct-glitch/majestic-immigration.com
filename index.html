@@ -112,7 +112,7 @@ nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px
 .plan{width:100%;border-collapse:collapse;font-size:14px}
 .plan th{text-align:left;font-size:12.5px;font-weight:600;color:var(--light);padding:0 20px 12px 0;border-bottom:2px solid var(--navy)}
 .plan td{padding:20px 20px 20px 0;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.85;color:var(--mid)}
-.plan td:first-child{font-family:'Noto Serif TC',serif;font-size:16px;font-weight:600;color:var(--navy);width:200px}
+.plan td:first-child{font-family:'Noto Serif TC',serif;font-size:16px;font-weight:600;color:var(--navy);width:250px}
 .plan td:first-child small{display:block;font-family:'Noto Sans TC',sans-serif;font-size:12px;font-weight:400;color:var(--light)}
 .plan-note{font-size:12.5px;color:var(--light);margin-top:16px}
 
@@ -124,6 +124,26 @@ nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px
 .proc span{font-size:13.5px;color:var(--mid);line-height:1.85}
 
 .aud-two{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}
+
+
+/* DESIGN LAYER */
+.ic{width:24px;height:24px;flex-shrink:0}
+.sec-title::before{content:'';display:block;width:36px;height:3px;background:var(--gold);margin-bottom:16px}
+.why-item h4{display:flex;align-items:center;gap:14px}
+.why-item h4 .ic{color:var(--gold);width:26px;height:26px}
+.assess b{display:flex;align-items:center;gap:12px}
+.assess b .ic{color:var(--gold);width:26px;height:26px}
+.tile .ic{width:34px;height:34px;color:var(--gold);margin-bottom:14px}
+.fact b{font-size:44px;line-height:1.1;margin-bottom:10px}
+.proc em{font-size:64px;line-height:1;color:var(--gold);margin-bottom:14px;font-weight:600}
+.proc{border-top:3px solid var(--gold)}
+.plan th{background:var(--navy);color:#fff;padding:14px 20px;border-bottom:none}
+.plan td{padding:22px 20px}
+.plan tr td:first-child{border-left:3px solid var(--gold)}
+.story{border-top:3px solid var(--gold)}
+.story .res{background:#faf4e2;border-left:3px solid var(--gold);padding:12px 14px;border-radius:0 3px 3px 0}
+.cta{border-top:4px solid var(--gold)}
+.svc-gold{background:var(--gold);color:var(--navy2)}
 
 /* CTA BAR */
 .cta{background:var(--navy2);padding:64px 0}
@@ -180,6 +200,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></symbol><symbol id="i-id" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.5-1.5 5.5-1.5 6 0M14 10h4M14 14h4"/></symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 7h6"/></symbol><symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol><symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></symbol><symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol><symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol><symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4-6 8-6s7 1.5 8 6"/></symbol><symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></symbol><symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol><symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1 1-1.5 2.5-1.5s2.5.6 2.5 1.7c0 2-5 1.3-5 3.6 0 1.1 1 1.7 2.5 1.7s2.5-.5 2.5-1.5"/></symbol><symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></symbol><symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol><symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol></defs></svg>
 
 <nav>
   <a href="index.html" class="logo"><img src="logo.png" alt="Majestic" onerror="this.style.display='none';this.nextSibling.style.display='block'"><span style="display:none;font-family:'Noto Serif TC',serif;font-size:18px;font-weight:700;color:#1a2744">MAJESTIC</span></a>
@@ -225,10 +246,10 @@ footer{background:var(--navy);padding:50px 80px 28px}
 
 <!-- ASSESS STRIP -->
 <div class="assess"><div class="wrap"><div class="assess-grid">
-  <a href="hk-education.html"><b>香港升學</b><span>八大院校本科、碩士、博士申請</span></a>
-  <a href="identity-investment.html"><b>香港身份規劃</b><span>高才通 / 優才 / CIES / IANG</span></a>
-  <a href="uk-education.html"><b>英國 MBA / DBA</b><span>在職管理層高端進修</span></a>
-  <a href="contact.html"><b>免費評估</b><span>一個工作天內由顧問回覆</span></a>
+  <a href="hk-education.html"><b><svg class="ic"><use href="#i-cap"/></svg>香港升學</b><span>八大院校本科、碩士、博士申請</span></a>
+  <a href="identity-investment.html"><b><svg class="ic"><use href="#i-id"/></svg>香港身份規劃</b><span>高才通 / 優才 / CIES / IANG</span></a>
+  <a href="uk-education.html"><b><svg class="ic"><use href="#i-globe"/></svg>英國 MBA / DBA</b><span>在職管理層高端進修</span></a>
+  <a href="contact.html"><b><svg class="ic"><use href="#i-chat"/></svg>免費評估</b><span>一個工作天內由顧問回覆</span></a>
 </div></div></div>
 
 <!-- SERVICES -->
@@ -241,25 +262,25 @@ footer{background:var(--navy);padding:50px 80px 28px}
   </div>
   <div class="tiles">
     <div class="tile" style="background-image:url('hero-bg.png');background-position:2% center">
-      <h3>香港升學</h3>
+      <svg class="ic"><use href="#i-cap"/></svg><h3>香港升學</h3>
       <p>協助內地學生申請香港八大及其他院校，由選校、文書、面試到赴港簽證。</p>
       <ul><li>本科 / 碩士 / 博士</li><li>非本地生簽證安排</li><li>面試及文書指導</li></ul>
       <a href="hk-education.html">了解香港升學</a>
     </div>
     <div class="tile" style="background-image:url('hero-bg.png');background-position:30% center">
-      <h3>香港身份規劃</h3>
+      <svg class="ic"><use href="#i-id"/></svg><h3>香港身份規劃</h3>
       <p>按學歷、經驗及資產狀況，配對最合適的申請途徑，並說明要求、時間及風險。</p>
       <ul><li>高才通 TTPS</li><li>優才計劃 QMAS</li><li>CIES / 輸入內地人才 IANG</li></ul>
       <a href="identity-investment.html">了解身份規劃</a>
     </div>
     <div class="tile" style="background-image:url('hero-bg.png');background-position:92% center">
-      <h3>英國 MBA / DBA</h3>
+      <svg class="ic"><use href="#i-globe"/></svg><h3>英國 MBA / DBA</h3>
       <p>為在職管理層介紹英國大學課程，按學習模式、時間及預算協助比較及申請。</p>
       <ul><li>MBA 工商管理碩士</li><li>DBA 工商管理博士</li><li>兼讀 / 遙距及面授</li></ul>
       <a href="uk-education.html">了解英國進修</a>
     </div>
     <div class="tile" style="background-image:url('hero-bg.png');background-position:62% center">
-      <h3>家庭整體規劃</h3>
+      <svg class="ic"><use href="#i-home"/></svg><h3>家庭整體規劃</h3>
       <p>將子女升學、家庭成員身份及資產安排放在同一時間表內，由同一位顧問統籌。</p>
       <ul><li>子女教育路徑</li><li>配偶及父母身份</li><li>來港安頓支援</li></ul>
       <a href="contact.html">預約諮詢</a>
@@ -319,10 +340,10 @@ footer{background:var(--navy);padding:50px 80px 28px}
       <p class="sec-intro">Majestic 規模精簡，客戶不會被轉交給不同部門。以下是我們對每位客戶的做法。</p>
     </div>
     <div class="why-list">
-      <div class="why-item"><h4>專屬顧問，全程跟進</h4><p>由同一位顧問負責評估、策劃及申請，客戶不需要重複說明個人背景。</p></div>
-      <div class="why-item"><h4>先評估，再提出方案</h4><p>首次諮詢免費。我們會明確說明哪個計劃適合、哪個不適合，包括成功機會較低的情況。</p></div>
-      <div class="why-item"><h4>收費清晰</h4><p>服務範圍及收費在簽約前以書面列明，不設隱藏收費。</p></div>
-      <div class="why-item"><h4>一個工作天內回覆</h4><p>查詢經 WhatsApp、微信、電話或表格提交，我們於一個工作天內跟進。</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-user"/></svg>專屬顧問，全程跟進</h4><p>由同一位顧問負責評估、策劃及申請，客戶不需要重複說明個人背景。</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-doc"/></svg>先評估，再提出方案</h4><p>首次諮詢免費。我們會明確說明哪個計劃適合、哪個不適合，包括成功機會較低的情況。</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-coin"/></svg>收費清晰</h4><p>服務範圍及收費在簽約前以書面列明，不設隱藏收費。</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-clock"/></svg>一個工作天內回覆</h4><p>查詢經 WhatsApp、微信、電話或表格提交，我們於一個工作天內跟進。</p></div>
     </div>
   </div>
 </div>
@@ -335,10 +356,10 @@ footer{background:var(--navy);padding:50px 80px 28px}
       <p class="sec-intro">客戶以內地專業人士及其家庭為主，以下是最常見的情況。</p>
     </div>
     <div class="why-list aud-two">
-      <div class="why-item"><h4>內地企業家</h4><p>希望為家庭取得香港身份，並同步安排子女教育及資產配置。</p></div>
-      <div class="why-item"><h4>專業及管理人員</h4><p>具備學歷及工作經驗，考慮高才通、優才或輸入內地人才計劃，或進修 MBA / DBA。</p></div>
-      <div class="why-item"><h4>學生及家長</h4><p>內地高中或本科生計劃赴港升學，需要選校、申請及簽證協助。</p></div>
-      <div class="why-item"><h4>高淨值家庭</h4><p>評估 CIES 投資入境計劃，並與家庭整體規劃配合。</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-building"/></svg>內地企業家</h4><p>希望為家庭取得香港身份，並同步安排子女教育及資產配置。</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-briefcase"/></svg>專業及管理人員</h4><p>具備學歷及工作經驗，考慮高才通、優才或輸入內地人才計劃，或進修 MBA / DBA。</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-cap"/></svg>學生及家長</h4><p>內地高中或本科生計劃赴港升學，需要選校、申請及簽證協助。</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-shield"/></svg>高淨值家庭</h4><p>評估 CIES 投資入境計劃，並與家庭整體規劃配合。</p></div>
     </div>
   </div>
 </div>
