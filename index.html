@@ -3,9 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Majestic Education & Immigration — 首頁</title>
+<title>香港升學及身份規劃顧問｜高才通、優才、CIES｜Majestic Education & Immigration</title>
+<meta name="description" content="Majestic 為內地專業人士及家庭提供香港升學申請、香港身份規劃（高才通 TTPS、優才 QMAS、CIES、輸入內地人才）及英國 MBA / DBA 進修顧問服務。首次諮詢免費，一位顧問全程跟進。">
+<link rel="canonical" href="https://majestic-immigration.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_HK">
+<meta property="og:site_name" content="Majestic Education & Immigration Consultancy">
+<meta property="og:title" content="香港升學及身份規劃顧問｜Majestic Education & Immigration">
+<meta property="og:description" content="香港升學、高才通、優才、CIES 及英國 MBA / DBA 進修顧問服務，首次諮詢免費。">
+<meta property="og:url" content="https://majestic-immigration.com/">
+<meta property="og:image" content="https://majestic-immigration.com/hero-hk.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Majestic Education & Immigration Consultancy","url":"https://majestic-immigration.com/","logo":"https://majestic-immigration.com/logo.png","image":"https://majestic-immigration.com/hero-hk.jpg","telephone":"+852 5338 4136","email":"info@majestic-immigration.com","description":"香港升學申請、香港身份規劃及英國 MBA / DBA 進修顧問服務","address":{"@type":"PostalAddress","streetAddress":"荃灣海盛路 11 號 One Midtown 38 樓 3805 室","addressLocality":"荃灣","addressRegion":"新界","addressCountry":"HK"},"areaServed":["HK","CN"],"knowsLanguage":["zh-HK","zh-CN","en"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--navy:#1a2744;--navy2:#0f1a30;--gold:#c9a84c;--white:#fff;--off:#f8f6f1;--mid:#4a5568;--light:#718096;--border:#e2ddd4}
@@ -30,28 +42,28 @@ nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px
 
 /* HERO */
 .wrap{max-width:1160px;margin:0 auto;padding:0 48px}
-.hero{position:relative;min-height:600px;display:flex;align-items:center;background:var(--navy2);overflow:hidden}
-.hero-img{position:absolute;inset:0;background:url('hero-hk.jpg') center 78%/cover}
-.hero-img::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,26,48,.92) 0%,rgba(15,26,48,.72) 45%,rgba(15,26,48,.25) 100%)}
+.hero{position:relative;min-height:600px;display:flex;align-items:center;background:#fff;overflow:hidden}
+/*HEROIMG*/.hero-img{position:absolute;inset:0;background:linear-gradient(90deg,#fff 0%,#fff 42%,rgba(255,255,255,.7) 54%,rgba(255,255,255,0) 70%),url('hero-hk.jpg') right bottom/auto 118% no-repeat,#fff}
+.hero-img::after{content:'';position:absolute;inset:0;background:none}
 .hero-inner{position:relative;z-index:2;width:100%}
-.hero-h1{font-family:'Noto Serif TC',serif;font-size:42px;font-weight:600;color:#fff;line-height:1.45;letter-spacing:.02em;max-width:620px;margin-bottom:22px}
-.hero-sub{color:rgba(255,255,255,.86);font-size:16px;line-height:1.9;max-width:520px;margin-bottom:36px}
+.hero-h1{font-family:'Noto Sans TC',sans-serif;font-size:42px;font-weight:600;color:var(--navy);line-height:1.45;letter-spacing:.02em;max-width:560px;margin-bottom:22px}
+.hero-sub{color:#4a5568;font-size:16px;line-height:1.9;max-width:520px;margin-bottom:36px}
 .hero-btns{display:flex;gap:14px;flex-wrap:wrap}
 .btn-gold{background:var(--gold);color:var(--navy2);padding:14px 30px;border-radius:2px;font-size:15px;font-weight:700;display:inline-block}
-.btn-line{border:1px solid rgba(255,255,255,.7);color:#fff;padding:14px 30px;border-radius:2px;font-size:15px;font-weight:500;display:inline-block}
-.btn-line:hover{background:rgba(255,255,255,.1)}
+.btn-line{border:1px solid var(--navy);color:var(--navy);padding:14px 30px;border-radius:2px;font-size:15px;font-weight:500;display:inline-block;background:#fff}
+.btn-line:hover{background:#f1efe9}
 
 /* SECTIONS */
 .sec{padding:84px 0}
 .bg-off{background:var(--off)}
 .sec-head{display:grid;grid-template-columns:260px 1fr;gap:32px;margin-bottom:44px;align-items:baseline}
-.sec-title{font-family:'Noto Serif TC',serif;font-size:28px;font-weight:600;color:var(--navy);line-height:1.5}
+.sec-title{font-family:'Noto Sans TC',sans-serif;font-size:28px;font-weight:700;color:var(--navy);line-height:1.5}
 .sec-intro{font-size:15px;color:var(--mid);line-height:1.9;max-width:620px}
 
 /* SERVICES */
 .svc-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:64px;row-gap:48px}
 .svc{border-top:2px solid var(--navy);padding-top:22px}
-.svc h3{font-family:'Noto Serif TC',serif;font-size:20px;font-weight:600;margin-bottom:10px}
+.svc h3{font-family:'Noto Sans TC',sans-serif;font-size:20px;font-weight:600;margin-bottom:10px}
 .svc p{font-size:14px;color:var(--mid);line-height:1.9;margin-bottom:14px;max-width:460px}
 .svc .tags{font-size:13px;color:var(--light);line-height:1.9;margin-bottom:16px}
 .svc a.more{font-size:13.5px;font-weight:600;color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:2px}
@@ -59,14 +71,14 @@ nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px
 /* WHY */
 .why-list{border-top:1px solid var(--border)}
 .why-item{display:grid;grid-template-columns:260px 1fr;gap:32px;padding:26px 0;border-bottom:1px solid var(--border);align-items:baseline}
-.why-item h4{font-family:'Noto Serif TC',serif;font-size:19px;font-weight:600;color:var(--navy);line-height:1.5}
+.why-item h4{font-family:'Noto Sans TC',sans-serif;font-size:19px;font-weight:600;color:var(--navy);line-height:1.5}
 .why-item p{font-size:15px;color:var(--mid);line-height:1.9}
 
 /* STORIES */
 .story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
 .story{border-top:1px solid var(--navy);padding-top:20px}
 .story .cat{font-size:12.5px;color:var(--gold);font-weight:600;margin-bottom:10px}
-.story h4{font-family:'Noto Serif TC',serif;font-size:17px;font-weight:600;line-height:1.6;margin-bottom:12px}
+.story h4{font-family:'Noto Sans TC',sans-serif;font-size:17px;font-weight:600;line-height:1.6;margin-bottom:12px}
 .story p{font-size:13.5px;color:var(--mid);line-height:1.9;margin-bottom:12px}
 .story .res{border-left:2px solid var(--gold);padding-left:12px;color:var(--navy);font-weight:500}
 
@@ -86,7 +98,7 @@ nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px
 .assess a{padding:26px 28px;border-right:1px solid var(--border);display:block;transition:background .2s}
 .assess a:last-child{border-right:none}
 .assess a:hover{background:var(--off)}
-.assess b{display:block;font-family:'Noto Serif TC',serif;font-size:17px;font-weight:600;color:var(--navy);margin-bottom:6px}
+.assess b{display:block;font-family:'Noto Sans TC',sans-serif;font-size:17px;font-weight:600;color:var(--navy);margin-bottom:6px}
 .assess span{font-size:13px;color:var(--mid);line-height:1.7;display:block}
 
 /* PHOTO TILES */
@@ -99,7 +111,7 @@ nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px
 .tile:first-child{border-left:none}
 .tile:hover{box-shadow:inset 0 3px 0 var(--gold)}
 .tile>*{position:relative}
-.tile h3{font-family:'Noto Serif TC',serif;font-size:21px;font-weight:600;margin-bottom:10px}
+.tile h3{font-family:'Noto Sans TC',sans-serif;font-size:21px;font-weight:600;margin-bottom:10px}
 .tile p{font-size:13.5px;line-height:1.85;color:rgba(255,255,255,.88);margin-bottom:12px}
 .tile ul{list-style:none;margin-bottom:16px;border-top:1px solid rgba(255,255,255,.25);padding-top:10px}
 .tile li{font-size:12.5px;color:rgba(255,255,255,.8);padding:3px 0}
@@ -110,21 +122,21 @@ nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px
 .facts-grid{display:grid;grid-template-columns:repeat(4,1fr)}
 .fact{padding:0 28px;border-left:1px solid rgba(255,255,255,.18)}
 .fact:first-child{border-left:none;padding-left:0}
-.fact b{display:block;font-family:'Noto Serif TC',serif;font-size:28px;font-weight:600;color:var(--gold);margin-bottom:6px}
+.fact b{display:block;font-family:'Noto Sans TC',sans-serif;font-size:28px;font-weight:600;color:var(--gold);margin-bottom:6px}
 .fact span{font-size:13px;color:rgba(255,255,255,.75);line-height:1.7}
 
 /* PLAN TABLE */
 .plan{width:100%;border-collapse:collapse;font-size:14px}
 .plan th{text-align:left;font-size:12.5px;font-weight:600;color:var(--light);padding:0 20px 12px 0;border-bottom:2px solid var(--navy)}
 .plan td{padding:20px 20px 20px 0;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.85;color:var(--mid)}
-.plan td:first-child{font-family:'Noto Serif TC',serif;font-size:16px;font-weight:600;color:var(--navy);width:250px}
+.plan td:first-child{font-family:'Noto Sans TC',sans-serif;font-size:16px;font-weight:600;color:var(--navy);width:250px}
 .plan td:first-child small{display:block;font-family:'Noto Sans TC',sans-serif;font-size:12px;font-weight:400;color:var(--light)}
 .plan-note{font-size:12.5px;color:var(--light);margin-top:16px}
 
 /* PROCESS */
 .proc{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--navy)}
 .proc div{padding:24px 28px 0 0}
-.proc em{font-style:normal;font-family:'Noto Serif TC',serif;font-size:30px;color:var(--gold);font-weight:600;display:block;margin-bottom:8px}
+.proc em{font-style:normal;font-family:'Noto Sans TC',sans-serif;font-size:30px;color:var(--gold);font-weight:600;display:block;margin-bottom:8px}
 .proc b{display:block;font-size:15px;margin-bottom:6px;color:var(--navy)}
 .proc span{font-size:13.5px;color:var(--mid);line-height:1.85}
 
@@ -153,7 +165,7 @@ nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px
 /* CTA BAR */
 .cta{background:var(--navy2);padding:64px 0}
 .cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
-.cta h2{font-family:'Noto Serif TC',serif;font-size:26px;font-weight:600;color:#fff;margin-bottom:8px}
+.cta h2{font-family:'Noto Sans TC',sans-serif;font-size:26px;font-weight:600;color:#fff;margin-bottom:8px}
 .cta p{font-size:14px;color:rgba(255,255,255,.72);line-height:1.8}
 .cta-btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn-wa{background:#25D366;color:#fff;padding:13px 24px;border-radius:2px;font-size:14px;font-weight:600;display:inline-block}
@@ -197,18 +209,72 @@ footer{background:var(--navy);padding:50px 80px 28px}
 }
 @media(max-width:600px){
   .hero-h1{font-size:30px}
-  .hero-img::after{background:rgba(15,26,48,.82)}
+  .hero-img{background:url('hero-hk.jpg') center bottom/cover}
+  .hero-img::after{background:rgba(255,255,255,.86)}
   .assess-grid,.tiles,.facts-grid,.proc{grid-template-columns:1fr}
   .assess{margin-top:0}
   .footer-grid{grid-template-columns:1fr}
 }
+/* LIGHT THEME */
+.tile,.tile:nth-child(2),.tile:nth-child(3),.tile:nth-child(4){background:#fff;color:var(--navy);border:1px solid var(--border);border-left:none;border-top:3px solid var(--navy);min-height:360px;justify-content:flex-start}
+.tile:first-child{border-left:1px solid var(--border)}
+.tile:hover{box-shadow:inset 0 3px 0 var(--gold);border-top-color:var(--gold)}
+.tile p{color:var(--mid)}
+.tile ul{border-top:1px solid var(--border)}
+.tile li{color:var(--mid)}
+.tile a{color:var(--navy)}
+.facts{background:var(--off);padding:44px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.fact{border-left:1px solid var(--border)}
+.fact b{color:var(--navy)}
+.fact span{color:var(--mid)}
+.cta{background:var(--off);border-top:1px solid var(--border)}
+.cta h2{color:var(--navy)}
+.cta p{color:var(--mid)}
+footer{background:var(--off);border-top:1px solid var(--border)}
+.ft,.footer-col a,.footer-bot,.footer-bot a{color:var(--mid)}
+.footer-col h4{color:var(--navy)}
+.sb{border-color:var(--border);color:var(--mid)}
+.footer-bot{border-top:1px solid var(--border)}
+/* SECTION HEAD: intro under title */
+.sec-head{display:block;margin-bottom:40px}
+.sec-intro{font-size:13.5px;color:var(--light);line-height:1.8;max-width:620px;margin-top:6px}
+.why-item{align-items:start}
+.why-item p{margin-top:2px}
+.fact b{font-size:26px;white-space:nowrap;font-weight:700}
+.fact{padding:0 20px}
+/* READABILITY */
+.sec-intro{font-size:15px;max-width:780px;color:var(--mid);text-wrap:pretty}
+.plan{font-size:15.5px}
+.plan th{font-size:13.5px}
+.plan td{text-wrap:pretty;line-height:1.9}
+.plan td:first-child{font-size:17px;width:240px}
+.plan td:first-child small{font-size:13px}
+.plan td:nth-child(2){width:250px}
+.plan-note{font-size:13.5px}
+.tile p{font-size:14.5px}.tile li{font-size:13.5px}
+.why-item p,.story p,.ins-row .t{text-wrap:pretty}
+/* ALIGN + SCANNABLE */
+nav{padding:0 max(24px,calc((100% - 1064px)/2))}
+footer{padding:50px max(24px,calc((100% - 1064px)/2)) 28px}
+.proc span{font-size:14.5px;line-height:1.8;color:var(--mid)}
+.proc b{font-size:16.5px}
+.proc{gap:0 32px}
+.aud-two{grid-template-columns:repeat(4,1fr);column-gap:0;border-top:2px solid var(--navy)}
+.aud-two .why-item{grid-template-columns:1fr;gap:8px;padding:26px 24px 28px 24px;border-bottom:1px solid var(--border);border-left:1px solid var(--border)}
+.aud-two .why-item:first-child{border-left:none;padding-left:0}
+.aud-two .why-item h4{flex-direction:column;align-items:flex-start;gap:12px;font-size:18px}
+.aud-two .why-item p{font-size:14.5px;margin-top:0}
+@media(max-width:960px){.aud-two{grid-template-columns:1fr 1fr}.aud-two .why-item:nth-child(odd){border-left:none;padding-left:0}}
+@media(max-width:600px){.aud-two{grid-template-columns:1fr}.aud-two .why-item{border-left:none;padding-left:0}}
+.aud-two .why-item{align-content:start;align-items:start}
+.aud-two .why-item p{margin:0}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></symbol><symbol id="i-id" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.5-1.5 5.5-1.5 6 0M14 10h4M14 14h4"/></symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 7h6"/></symbol><symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol><symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></symbol><symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol><symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol><symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4-6 8-6s7 1.5 8 6"/></symbol><symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></symbol><symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol><symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1 1-1.5 2.5-1.5s2.5.6 2.5 1.7c0 2-5 1.3-5 3.6 0 1.1 1 1.7 2.5 1.7s2.5-.5 2.5-1.5"/></symbol><symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></symbol><symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol><symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol></defs></svg>
 
 <nav>
-  <a href="index.html" class="logo"><img src="logo.png" alt="Majestic" onerror="this.style.display='none';this.nextSibling.style.display='block'"><span style="display:none;font-family:'Noto Serif TC',serif;font-size:18px;font-weight:700;color:#1a2744">MAJESTIC</span></a>
+  <a href="index.html" class="logo"><img src="logo.png" alt="Majestic" onerror="this.style.display='none';this.nextSibling.style.display='block'"><span style="display:none;font-family:'Noto Sans TC',sans-serif;font-size:18px;font-weight:700;color:#1a2744">MAJESTIC</span></a>
   <ul class="nav-links">
     <li><a href="index.html">首頁</a></li>
     <li><a href="about.html">關於我們</a></li>
@@ -311,7 +377,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
     <table class="plan">
       <thead><tr><th>計劃</th><th>適合對象</th><th>基本要求</th></tr></thead>
       <tbody>
-        <tr><td>高才通<small>TTPS</small></td><td>高收入人士、全球百大院校畢業生</td><td>A 類：上一年度年薪達港幣 250 萬元或以上。B 類：百大院校學士學位，加上近年 3 年工作經驗。C 類：百大院校學士學位，工作經驗少於 3 年。</td></tr>
+        <tr><td>高才通<small>TTPS</small></td><td>高收入人士、百大院校畢業生</td><td>A 類：上一年度年薪達港幣 250 萬元或以上。B 類：百大院校學士學位，加上近年&nbsp;3&nbsp;年工作經驗。C 類：百大院校學士學位，工作經驗少於&nbsp;3&nbsp;年。</td></tr>
         <tr><td>優才計劃<small>QMAS</small></td><td>具備才能或技能的專業人士</td><td>綜合計分制，按年齡、學歷、工作經驗、語言能力及家庭背景評分，申請時不需要先有僱主聘用。</td></tr>
         <tr><td>新資本投資者入境計劃<small>CIES</small></td><td>高淨值人士</td><td>淨資產不少於港幣 3,000 萬元，並投資於政府許可的金融資產及相關項目。</td></tr>
         <tr><td>輸入內地人才計劃<small>IANG / ASMTP</small></td><td>有香港僱主聘用的內地人才</td><td>須獲香港企業聘用，從事本港有需要的專業職位，視乎職位及資歷而定。</td></tr>
@@ -326,13 +392,13 @@ footer{background:var(--navy);padding:50px 80px 28px}
   <div class="wrap">
     <div class="sec-head">
       <h2 class="sec-title">服務流程</h2>
-      <p class="sec-intro">由首次聯絡到完成申請，每個階段都有明確交付，並由同一位顧問跟進。</p>
+      <p class="sec-intro">由首次聯絡到完成申請，同一位顧問跟進。</p>
     </div>
     <div class="proc">
-      <div><em>1</em><b>免費評估</b><span>了解學歷、工作、家庭及資產狀況，初步判斷可行途徑。</span></div>
-      <div><em>2</em><b>方案與報價</b><span>列出建議方案、時間表及收費，簽約前以書面說明。</span></div>
-      <div><em>3</em><b>準備及遞交</b><span>協助整理文件、撰寫文書及遞交申請，並跟進補件要求。</span></div>
-      <div><em>4</em><b>跟進至完成</b><span>獲批後協助後續手續，包括來港安頓及子女入學安排。</span></div>
+      <div><em>1</em><b>免費評估</b><span>了解背景，初步判斷可行途徑</span></div>
+      <div><em>2</em><b>方案與報價</b><span>列明方案、時間表及收費</span></div>
+      <div><em>3</em><b>準備及遞交</b><span>整理文件、撰寫文書、遞交申請</span></div>
+      <div><em>4</em><b>跟進至完成</b><span>獲批後協助來港安頓及子女入學</span></div>
     </div>
   </div>
 </div>
@@ -342,13 +408,13 @@ footer{background:var(--navy);padding:50px 80px 28px}
   <div class="wrap">
     <div class="sec-head">
       <h2 class="sec-title">我們的工作方式</h2>
-      <p class="sec-intro">Majestic 規模精簡，客戶不會被轉交給不同部門。以下是我們對每位客戶的做法。</p>
+      <p class="sec-intro">規模精簡，客戶不會被轉交不同部門。</p>
     </div>
     <div class="why-list">
-      <div class="why-item"><h4><svg class="ic"><use href="#i-user"/></svg>專屬顧問，全程跟進</h4><p>由同一位顧問負責評估、策劃及申請，客戶不需要重複說明個人背景。</p></div>
-      <div class="why-item"><h4><svg class="ic"><use href="#i-doc"/></svg>先評估，再提出方案</h4><p>首次諮詢免費。我們會明確說明哪個計劃適合、哪個不適合，包括成功機會較低的情況。</p></div>
-      <div class="why-item"><h4><svg class="ic"><use href="#i-coin"/></svg>收費清晰</h4><p>服務範圍及收費在簽約前以書面列明，不設隱藏收費。</p></div>
-      <div class="why-item"><h4><svg class="ic"><use href="#i-clock"/></svg>一個工作天內回覆</h4><p>查詢經 WhatsApp、微信、電話或表格提交，我們於一個工作天內跟進。</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-user"/></svg>專屬顧問，全程跟進</h4><p>一位顧問負責評估、策劃至申請，毋須重複交代背景。</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-doc"/></svg>先評估，再提出方案</h4><p>首次諮詢免費，並坦白說明適合與不適合的計劃。</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-coin"/></svg>收費清晰</h4><p>簽約前以書面列明服務範圍及收費。</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-clock"/></svg>一個工作天內回覆</h4><p>WhatsApp、微信、電話或表格查詢，一個工作天內跟進。</p></div>
     </div>
   </div>
 </div>
@@ -361,10 +427,10 @@ footer{background:var(--navy);padding:50px 80px 28px}
       <p class="sec-intro">客戶以內地專業人士及其家庭為主，以下是最常見的情況。</p>
     </div>
     <div class="why-list aud-two">
-      <div class="why-item"><h4><svg class="ic"><use href="#i-building"/></svg>內地企業家</h4><p>希望為家庭取得香港身份，並同步安排子女教育及資產配置。</p></div>
-      <div class="why-item"><h4><svg class="ic"><use href="#i-briefcase"/></svg>專業及管理人員</h4><p>具備學歷及工作經驗，考慮高才通、優才或輸入內地人才計劃，或進修 MBA / DBA。</p></div>
-      <div class="why-item"><h4><svg class="ic"><use href="#i-cap"/></svg>學生及家長</h4><p>內地高中或本科生計劃赴港升學，需要選校、申請及簽證協助。</p></div>
-      <div class="why-item"><h4><svg class="ic"><use href="#i-shield"/></svg>高淨值家庭</h4><p>評估 CIES 投資入境計劃，並與家庭整體規劃配合。</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-building"/></svg>內地企業家</h4><p>為家庭取得香港身份，並安排子女教育及資產配置</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-briefcase"/></svg>專業及管理人員</h4><p>考慮高才通、優才、輸入內地人才或 MBA / DBA</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-cap"/></svg>學生及家長</h4><p>赴港升學：選校、申請及簽證協助</p></div>
+      <div class="why-item"><h4><svg class="ic"><use href="#i-shield"/></svg>高淨值家庭</h4><p>評估 CIES，配合家庭整體規劃</p></div>
     </div>
   </div>
 </div>
@@ -437,7 +503,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
 <footer>
   <div class="footer-grid">
     <div>
-      <img src="logo.png" alt="Majestic" style="height:44px;filter:brightness(0) invert(1);margin-bottom:10px" onerror="this.style.display='none'">
+      <img src="logo.png" alt="Majestic" style="height:44px;margin-bottom:10px" onerror="this.style.display='none'">
       <p class="ft">以專業與誠信，為內地專業人士及家庭<br>提供香港升學、身份規劃及英國進修服務</p>
       <div class="social-row">
         <a href="https://www.facebook.com/Magesticeduvisa/" target="_blank" class="sb">f</a>

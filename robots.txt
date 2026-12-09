@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://majestic-immigration.com/sitemap.xml
