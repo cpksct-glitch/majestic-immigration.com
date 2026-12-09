@@ -92,7 +92,12 @@ nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px
 /* PHOTO TILES */
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
 .tile{position:relative;min-height:440px;display:flex;flex-direction:column;justify-content:flex-end;padding:30px 26px;color:#fff;background-size:cover}
-.tile::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,48,.15) 0%,rgba(15,26,48,.88) 72%)}
+.tile{min-height:400px;background:var(--navy);border-left:1px solid rgba(255,255,255,.1)}
+.tile:nth-child(2){background:#16223e}
+.tile:nth-child(3){background:var(--navy2)}
+.tile:nth-child(4){background:#22345c}
+.tile:first-child{border-left:none}
+.tile:hover{box-shadow:inset 0 3px 0 var(--gold)}
 .tile>*{position:relative}
 .tile h3{font-family:'Noto Serif TC',serif;font-size:21px;font-weight:600;margin-bottom:10px}
 .tile p{font-size:13.5px;line-height:1.85;color:rgba(255,255,255,.88);margin-bottom:12px}
@@ -261,25 +266,25 @@ footer{background:var(--navy);padding:50px 80px 28px}
     </div>
   </div>
   <div class="tiles">
-    <div class="tile" style="background-image:url('hero-bg.png');background-position:2% center">
+    <div class="tile">
       <svg class="ic"><use href="#i-cap"/></svg><h3>香港升學</h3>
       <p>協助內地學生申請香港八大及其他院校，由選校、文書、面試到赴港簽證。</p>
       <ul><li>本科 / 碩士 / 博士</li><li>非本地生簽證安排</li><li>面試及文書指導</li></ul>
       <a href="hk-education.html">了解香港升學</a>
     </div>
-    <div class="tile" style="background-image:url('hero-bg.png');background-position:30% center">
+    <div class="tile">
       <svg class="ic"><use href="#i-id"/></svg><h3>香港身份規劃</h3>
       <p>按學歷、經驗及資產狀況，配對最合適的申請途徑，並說明要求、時間及風險。</p>
       <ul><li>高才通 TTPS</li><li>優才計劃 QMAS</li><li>CIES / 輸入內地人才 IANG</li></ul>
       <a href="identity-investment.html">了解身份規劃</a>
     </div>
-    <div class="tile" style="background-image:url('hero-bg.png');background-position:92% center">
+    <div class="tile">
       <svg class="ic"><use href="#i-globe"/></svg><h3>英國 MBA / DBA</h3>
       <p>為在職管理層介紹英國大學課程，按學習模式、時間及預算協助比較及申請。</p>
       <ul><li>MBA 工商管理碩士</li><li>DBA 工商管理博士</li><li>兼讀 / 遙距及面授</li></ul>
       <a href="uk-education.html">了解英國進修</a>
     </div>
-    <div class="tile" style="background-image:url('hero-bg.png');background-position:62% center">
+    <div class="tile">
       <svg class="ic"><use href="#i-home"/></svg><h3>家庭整體規劃</h3>
       <p>將子女升學、家庭成員身份及資產安排放在同一時間表內，由同一位顧問統籌。</p>
       <ul><li>子女教育路徑</li><li>配偶及父母身份</li><li>來港安頓支援</li></ul>
