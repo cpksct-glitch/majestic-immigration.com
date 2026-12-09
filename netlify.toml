@@ -8,6 +8,11 @@
     X-XSS-Protection = "1; mode=block"
 
 [[redirects]]
+  from = "/uk-education.html"
+  to = "/executive-education.html"
+  status = 301
+
+[[redirects]]
   from = "/"
   to = "/index.html"
   status = 200
