@@ -52,7 +52,7 @@ nav{position:sticky;top:0;z-index:1000;background:var(--white);border-bottom:1px
 
 /* METABALL SELECTOR */
 #selector-wrap{display:flex;justify-content:center;padding:48px 0 8px;position:relative;height:80px}
-#sel-canvas{position:absolute;top:20px;left:50%;transform:translateX(-50%);pointer-events:none;cursor:pointer}
+#sel-canvas{position:absolute;top:20px;left:50%;transform:translateX(-50%);cursor:pointer}
 .sel-hint{text-align:center;font-size:14px;color:var(--light);margin-bottom:32px}
 
 /* CASES GRID */
@@ -100,6 +100,11 @@ footer{background:var(--navy);padding:50px 80px 28px}
 .case-hidden{display:none!important}
 
 @media(max-width:960px){nav{padding:0 20px}.nav-links{display:none}.cases-section,.testi-sec,.cta-bar{padding-left:24px;padding-right:24px}.cases-grid{grid-template-columns:1fr}.testi-grid{grid-template-columns:1fr}.page-hero-txt{padding:40px 24px}footer{padding:40px 24px 24px}.footer-grid{grid-template-columns:1fr 1fr}}
+/* mobile nav: keep 免費諮詢 on one line */
+.btn-nav{white-space:nowrap}
+@media(max-width:600px){.nav-phone{display:none}}
+@media(max-width:400px){nav{padding:0 14px}.nav-r{gap:8px}.btn-nav{padding:8px 12px;font-size:14px}}
+#sel-canvas{max-width:100%;height:auto!important}
 </style>
 </head>
 <body>
@@ -117,7 +122,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
     <li><a href="contact.html">聯絡我們</a></li>
   </ul>
   <div class="nav-r">
-    <span style="font-size:14px;color:var(--mid)">📞 +852 5338 4136</span>
+    <span class="nav-phone" style="font-size:14px;color:var(--mid);white-space:nowrap">📞 +852 5338 4136</span>
     <div class="lang-sw"><button class="lb on">繁</button><button class="lb">简</button><button class="lb">EN</button></div>
     <a href="contact.html" class="btn-nav">免費諮詢</a>
   </div>
@@ -350,7 +355,7 @@ const W=560,H=40;
 cv.width=W;cv.height=H;
 cv.style.width=W+'px';cv.style.height=H+'px';
 cv.style.cursor='pointer';
-wrap.style.width=W+'px';
+wrap.style.width=W+'px';wrap.style.maxWidth='100%';
 
 let expanded=false,selected=0,animating=false;
 let blobs=[];
@@ -437,7 +442,7 @@ function animBlobs(from,to,dur,done){
 cv.addEventListener('click',e=>{
   if(animating)return;
   const rect=cv.getBoundingClientRect();
-  const mx=e.clientX-rect.left;
+  const mx=(e.clientX-rect.left)*W/rect.width;
   if(!expanded){
     expanded=true;
     animBlobs(blobs,expandedBlobs(),400);

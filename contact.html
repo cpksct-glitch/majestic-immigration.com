@@ -114,6 +114,11 @@ footer{background:var(--navy);padding:50px 80px 28px}
 
 @media(max-width:960px){nav{padding:0 20px}.nav-links{display:none}.contact-wrap{grid-template-columns:1fr;padding:32px 24px}.contact-info{padding-right:0;border-right:none;border-bottom:1px solid var(--border);padding-bottom:32px;margin-bottom:32px}.contact-form{padding-left:0}.form-row{grid-template-columns:1fr}.office-sec{padding:40px 24px}footer{padding:40px 24px 24px}.footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.footer-grid{grid-template-columns:1fr}}
+/* mobile nav: keep 免費諮詢 on one line */
+.btn-nav{white-space:nowrap}
+@media(max-width:600px){.nav-phone{display:none}}
+@media(max-width:400px){nav{padding:0 14px}.nav-r{gap:8px}.btn-nav{padding:8px 12px;font-size:14px}}
+.contact-info,.contact-form{min-width:0}.contact-form select{max-width:100%}
 </style>
 </head>
 <body>
@@ -130,7 +135,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
     <li><a href="contact.html" class="cur">聯絡我們</a></li>
   </ul>
   <div class="nav-r">
-    <span style="font-size:14px;color:var(--mid)">📞 +852 5338 4136</span>
+    <span class="nav-phone" style="font-size:14px;color:var(--mid);white-space:nowrap">📞 +852 5338 4136</span>
     <div class="lang-sw"><button class="lb on">繁</button><button class="lb">简</button><button class="lb">EN</button></div>
     <a href="contact.html" class="btn-nav">免費諮詢</a>
   </div>
