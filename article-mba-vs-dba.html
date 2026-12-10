@@ -16,6 +16,9 @@
 <meta property="og:image" content="https://majestic-immigration.com/hero-hk.jpg">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "MBA 與 DBA：在職管理人員應如何選擇？", "description": "MBA 與 DBA 有何分別？比較英國在職兼讀 MBA 與 DBA 的課程性質、學歷及工作經驗要求、申請材料和修讀時間，助在職管理人員選擇合適課程。", "datePublished": "2026-12-09", "dateModified": "2026-12-10", "image": "https://majestic-immigration.com/hero-hk.jpg", "inLanguage": "zh-HK", "author": {"@type": "Organization", "name": "Majestic Education & Immigration Consultancy"}, "publisher": {"@type": "Organization", "name": "Majestic Education & Immigration Consultancy", "logo": {"@type": "ImageObject", "url": "https://majestic-immigration.com/logo.png"}}, "mainEntityOfPage": "https://majestic-immigration.com/article-mba-vs-dba.html"}</script>
 
+<link rel="alternate" hreflang="zh-HK" href="https://majestic-immigration.com/article-mba-vs-dba.html">
+<link rel="alternate" hreflang="en" href="https://majestic-immigration.com/en/article-mba-vs-dba.html">
+<link rel="alternate" hreflang="x-default" href="https://majestic-immigration.com/article-mba-vs-dba.html">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -133,6 +136,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
 .btn-nav{white-space:nowrap}
 @media(max-width:600px){.nav-phone{display:none}}
 @media(max-width:400px){nav{padding:0 14px}.nav-r{gap:8px}.btn-nav{padding:8px 12px;font-size:14px}}
+@media(max-width:480px){.lb{padding:4px 7px}.logo img{height:46px}}
 /* mobile menu (☰) */
 .nav-burger{display:none;background:none;border:1px solid var(--border);border-radius:4px;width:40px;height:38px;font-size:20px;line-height:1;color:var(--navy);cursor:pointer;flex-shrink:0}
 @media(max-width:960px){.nav-burger{display:block}
@@ -252,110 +256,6 @@ nav.open .nav-links li+li{border-top:1px solid var(--off)}}
 <script>
 document.addEventListener('click',function(e){if(!e.target.closest('.nav-dropdown'))document.querySelectorAll('.nav-dd-menu').forEach(m=>m.classList.remove('open'));});
 
-// ── METABALL SELECTOR
-const CATS=['全部','身份規劃','升學資訊','MBA / DBA'];
-const wrap=document.getElementById('selector-wrap');
-const cv=document.getElementById('sel-canvas');
-const ctx=cv.getContext('2d');
-const W=520,H=40;
-cv.width=W;cv.height=H;
-cv.style.width=W+'px';cv.style.height=H+'px';
-cv.style.cursor='pointer';
-wrap.style.width=W+'px';
-
-let expanded=false,selected=0,animating=false,blobs=[];
-
-function lerp(a,b,t){return a+(b-a)*t}
-function easeOutCubic(t){return 1-Math.pow(1-t,3)}
-function easeOutElastic(t){if(t===0||t===1)return t;const p=0.38;return Math.pow(2,-10*t)*Math.sin((t-p/4)*(2*Math.PI)/p)+1;}
-
-const PW=120;
-function expandedBlobs(){
-  const total=CATS.length*PW;
-  const sx=(W-total)/2+PW/2;
-  return CATS.map((t,i)=>({x:sx+i*PW,y:H/2,r:16,rx:54,alpha:1,label:t,idx:i}));
-}
-function collapsedBlob(){
-  return [{x:W/2,y:H/2,r:16,rx:72,alpha:1,label:selected===0?'全部分類':CATS[selected],idx:selected}];
-}
-
-blobs=collapsedBlob();
-draw(blobs);
-
-function draw(bs){
-  ctx.clearRect(0,0,W,H);
-  bs.forEach(b=>{
-    const a=b.alpha??1,rx=b.rx||54,ry=b.r;
-    const isSel=expanded?(b.idx===selected):(bs.length===1);
-    ctx.save();ctx.globalAlpha=a;
-    const g=ctx.createRadialGradient(b.x,b.y,0,b.x,b.y,rx*1.2);
-    g.addColorStop(0,`rgba(26,39,68,${isSel?0.14:0.07})`);
-    g.addColorStop(1,'rgba(26,39,68,0)');
-    ctx.fillStyle=g;ctx.beginPath();ctx.ellipse(b.x,b.y,rx*1.2,ry*1.5,0,0,Math.PI*2);ctx.fill();
-    ctx.beginPath();ctx.ellipse(b.x,b.y,rx,ry,0,0,Math.PI*2);
-    ctx.fillStyle=isSel?'rgba(201,168,76,0.14)':'rgba(26,39,68,0.06)';ctx.fill();
-    ctx.strokeStyle=isSel?'rgba(201,168,76,0.8)':'rgba(26,39,68,0.16)';ctx.lineWidth=1;ctx.stroke();
-    const hg=ctx.createLinearGradient(b.x,b.y-ry,b.x,b.y+ry*0.3);
-    hg.addColorStop(0,'rgba(255,255,255,0.5)');hg.addColorStop(1,'rgba(255,255,255,0)');
-    ctx.beginPath();ctx.ellipse(b.x,b.y-ry*0.12,rx*0.5,ry*0.32,0,0,Math.PI*2);ctx.fillStyle=hg;ctx.fill();
-    ctx.restore();
-    ctx.save();ctx.globalAlpha=a;
-    ctx.font=`${isSel?'700':'500'} 12px 'Noto Sans TC',system-ui`;
-    ctx.fillStyle=isSel?'#1a2744':'rgba(26,39,68,0.55)';
-    ctx.textAlign='center';ctx.textBaseline='middle';
-    ctx.fillText(b.label,b.x,b.y+0.5);ctx.restore();
-  });
-}
-
-function anim(from,to,dur,done){
-  animating=true;
-  const start=performance.now();
-  const st=from.map(b=>({...b}));
-  while(st.length<to.length){const s=st[0]||{x:W/2,y:H/2,r:8,rx:20,alpha:0};st.push({...s,alpha:0,label:to[st.length].label,idx:to[st.length].idx});}
-  function frame(now){
-    const t=Math.min((now-start)/dur,1);
-    const ee=easeOutElastic(t),ec=easeOutCubic(t);
-    to.forEach((tb,i)=>{
-      if(!st[i])return;
-      st[i].x=lerp(st[i].x,tb.x,ee);st[i].r=lerp(st[i].r,tb.r,ec);
-      st[i].rx=lerp(st[i].rx,tb.rx,ee);st[i].alpha=lerp(st[i].alpha,tb.alpha,ec);
-      st[i].label=tb.label;st[i].idx=tb.idx;
-    });
-    draw(st.slice(0,to.length));
-    if(t<1)requestAnimationFrame(frame);
-    else{blobs=[...to];draw(blobs);animating=false;if(done)done();}
-  }
-  requestAnimationFrame(frame);
-}
-
-cv.addEventListener('click',e=>{
-  if(animating)return;
-  const rect=cv.getBoundingClientRect(),mx=e.clientX-rect.left;
-  if(!expanded){expanded=true;anim(blobs,expandedBlobs(),400);}
-  else{
-    const eb=expandedBlobs();let hit=-1;
-    eb.forEach((tb,i)=>{if(Math.abs(mx-tb.x)<60)hit=i;});
-    if(hit<0)return;
-    selected=hit;expanded=false;
-    anim(blobs,collapsedBlob(),360,()=>filter(CATS[selected]));
-  }
-});
-
-function filter(cat){
-  // filter featured
-  const feat=document.querySelector('.featured-card');
-  if(feat){
-    const show=cat==='全部'||feat.dataset.cat===cat;
-    feat.closest('.featured').style.display=show?'':'none';
-  }
-  // filter articles
-  document.querySelectorAll('.article-card').forEach(c=>{
-    const show=cat==='全部'||c.dataset.cat===cat;
-    c.classList.toggle('art-hidden',!show);
-    if(show){c.style.animation='fadeIn .35s ease';setTimeout(()=>c.style.animation='',400);}
-  });
-}
-filter('全部');
 </script>
 <script src="zh-sc.js"></script>
 </body>
