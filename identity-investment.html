@@ -109,6 +109,13 @@ footer{background:var(--navy);padding:50px 80px 28px}
 @media(max-width:600px){.nav-phone{display:none}}
 @media(max-width:400px){nav{padding:0 14px}.nav-r{gap:8px}.btn-nav{padding:8px 12px;font-size:14px}}
 @media(max-width:760px){.scheme-grid{grid-template-columns:1fr 1fr!important}}
+/* mobile menu (☰) */
+.nav-burger{display:none;background:none;border:1px solid var(--border);border-radius:4px;width:40px;height:38px;font-size:20px;line-height:1;color:var(--navy);cursor:pointer;flex-shrink:0}
+@media(max-width:960px){.nav-burger{display:block}
+nav.open .nav-links{display:flex;flex-direction:column;align-items:stretch;gap:0;position:absolute;top:80px;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);box-shadow:0 10px 24px rgba(26,39,68,.12);padding:8px 0;z-index:999}
+nav.open .nav-links a{display:block;padding:14px 24px;font-size:16px}
+nav.open .nav-links li+li{border-top:1px solid var(--off)}}
+@media(max-width:400px){.nav-burger{width:36px;height:36px;font-size:18px}}
 </style>
 </head>
 <body>
@@ -129,6 +136,7 @@ footer{background:var(--navy);padding:50px 80px 28px}
     <span class="nav-phone">📞 +852 5338 4136</span>
     <div class="lang-sw"><button class="lb on">繁</button><button class="lb">简</button><button class="lb">EN</button></div>
     <a href="contact.html" class="btn-nav">免費諮詢</a>
+    <button class="nav-burger" type="button" aria-label="選單" aria-expanded="false" onclick="var n=this.closest('nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.innerHTML=o?'&#10005;':'&#9776;'">&#9776;</button>
   </div>
 </nav>
 
