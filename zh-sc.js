@@ -3,10 +3,12 @@
 var PK=Object.keys(P).sort(function(a,b){return b.length-a.length});
 function conv(s){if(!s)return s;for(var i=0;i<PK.length;i++){if(s.indexOf(PK[i])>-1)s=s.split(PK[i]).join(P[PK[i]]);}var o='';for(var j=0;j<s.length;j++){var c=s[j];o+=C[c]||c;}return o;}
 function walk(n){if(n.nodeType===3){n.nodeValue=conv(n.nodeValue);return;}if(n.nodeType!==1)return;var t=n.tagName;if(t==='SCRIPT'||t==='STYLE')return;['placeholder','alt','title','aria-label'].forEach(function(a){if(n.hasAttribute&&n.hasAttribute(a))n.setAttribute(a,conv(n.getAttribute(a)));});for(var k=n.firstChild;k;k=k.nextSibling)walk(k);}
-function mark(l){document.querySelectorAll('.lb').forEach(function(b){var t=b.textContent.trim();b.classList.toggle('on',(l==='sc'&&(t==='简'||t==='簡'))||(l==='tc'&&t==='繁'));});}
+function mark(l){document.querySelectorAll('.lb').forEach(function(b){var t=b.textContent.trim();b.classList.toggle('on',(l==='sc'&&(t==='简'||t==='簡'))||(l==='tc'&&t==='繁')||(l==='en'&&t==='EN'));});}
+var EN=/^en/.test(document.documentElement.lang);
+function other(){var p=location.pathname;if(EN)return p.replace(/^\/en(\/|$)/,'/');return '/en'+(p==='/'||p===''?'/':p);}
 function get(){try{return localStorage.getItem('mj-lang')||'tc'}catch(e){return 'tc'}}
 function set(l){try{localStorage.setItem('mj-lang',l)}catch(e){}}
-window.setLang=function(l){if(l==='sc'){set('sc');if(document.documentElement.lang!=='zh-CN'){walk(document.body);document.title=conv(document.title);document.documentElement.lang='zh-CN';}mark('sc');}else if(l==='tc'){set('tc');if(document.documentElement.lang==='zh-CN'){location.reload();return;}mark('tc');}};
-function init(){document.querySelectorAll('.lb').forEach(function(b){var t=b.textContent.trim();if(t==='EN'){b.style.display='none';return;}b.onclick=function(){setLang(t==='繁'?'tc':'sc');};});if(get()==='sc')setLang('sc');}
+window.setLang=function(l){if(l==='en'){if(!EN)location.href=other()+location.hash;return;}if(EN){set(l);location.href=other()+location.hash;return;}if(l==='sc'){set('sc');if(document.documentElement.lang!=='zh-CN'){walk(document.body);document.title=conv(document.title);document.documentElement.lang='zh-CN';}mark('sc');}else if(l==='tc'){set('tc');if(document.documentElement.lang==='zh-CN'){location.reload();return;}mark('tc');}};
+function init(){document.querySelectorAll('.lb').forEach(function(b){var t=b.textContent.trim();b.style.display='';b.onclick=function(){setLang(t==='EN'?'en':t==='繁'?'tc':'sc');};});if(EN){mark('en');return;}if(get()==='sc')setLang('sc');else mark('tc');}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
