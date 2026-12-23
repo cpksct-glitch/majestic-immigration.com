@@ -13,6 +13,18 @@
   status = 301
 
 [[redirects]]
+  from = "/新聞及博客/*"
+  to = "/rss.xml"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/%E6%96%B0%E8%81%9E%E5%8F%8A%E5%8D%9A%E5%AE%A2/*"
+  to = "/rss.xml"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/"
   to = "/index.html"
   status = 200
