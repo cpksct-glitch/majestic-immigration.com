@@ -12,15 +12,130 @@
   to = "/executive-education.html"
   status = 301
 
+# Old website addresses (Chinese URLs) -> new pages
 [[redirects]]
-  from = "/新聞及博客/*"
+  from = "/新聞及博客/f.rss"
   to = "/rss.xml"
   status = 301
   force = true
 
 [[redirects]]
-  from = "/%E6%96%B0%E8%81%9E%E5%8F%8A%E5%8D%9A%E5%AE%A2/*"
+  from = "/%E6%96%B0%E8%81%9E%E5%8F%8A%E5%8D%9A%E5%AE%A2/f.rss"
   to = "/rss.xml"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/新聞及博客/*"
+  to = "/insights.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/%E6%96%B0%E8%81%9E%E5%8F%8A%E5%8D%9A%E5%AE%A2/*"
+  to = "/insights.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/新聞及博客"
+  to = "/insights.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/%E6%96%B0%E8%81%9E%E5%8F%8A%E5%8D%9A%E5%AE%A2"
+  to = "/insights.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/遙距博士課程"
+  to = "/executive-education.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/%E9%81%99%E8%B7%9D%E5%8D%9A%E5%A3%AB%E8%AA%B2%E7%A8%8B"
+  to = "/executive-education.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/遙距碩士課程"
+  to = "/executive-education.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/%E9%81%99%E8%B7%9D%E7%A2%A9%E5%A3%AB%E8%AA%B2%E7%A8%8B"
+  to = "/executive-education.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/香港簽證申請"
+  to = "/identity-investment.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/%E9%A6%99%E6%B8%AF%E7%B0%BD%E8%AD%89%E7%94%B3%E8%AB%8B"
+  to = "/identity-investment.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/優秀人才入境計劃"
+  to = "/identity-investment.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/%E5%84%AA%E7%A7%80%E4%BA%BA%E6%89%8D%E5%85%A5%E5%A2%83%E8%A8%88%E5%8A%83"
+  to = "/identity-investment.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/香港留學申請"
+  to = "/hk-education.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/%E9%A6%99%E6%B8%AF%E7%95%99%E5%AD%B8%E7%94%B3%E8%AB%8B"
+  to = "/hk-education.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/關於我們"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/聯繫我們"
+  to = "/contact.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/%E8%81%AF%E7%B9%AB%E6%88%91%E5%80%91"
+  to = "/contact.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terms-and-privacy-policy"
+  to = "/"
   status = 301
   force = true
 
