@@ -12,6 +12,25 @@
   to = "/executive-education.html"
   status = 301
 
+# Short links for social channels
+[[redirects]]
+  from = "/ig"
+  to = "/lp/talent.html?utm_source=ig"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/xhs"
+  to = "/lp/talent.html?utm_source=xhs"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/wechat"
+  to = "/lp/talent.html?utm_source=wechat"
+  status = 302
+  force = true
+
 # Old website addresses (Chinese URLs) -> new pages
 [[redirects]]
   from = "/新聞及博客/f.rss"
